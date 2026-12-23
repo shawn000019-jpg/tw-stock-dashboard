@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 14:56:09",
+  "updated_at": "2026-12-23 20:52:28",
   "sources": [
     "FinMind（量化資料，server-side）",
     "TWSE 臺灣證券交易所",
@@ -15,65 +15,55 @@
       {
         "id": "2317",
         "name": "鴻海",
-        "total5": 39470.432
-      },
-      {
-        "id": "2412",
-        "name": "中華電",
-        "total5": 14143.476999999999
+        "total5": 32775.122
       },
       {
         "id": "2382",
         "name": "廣達",
-        "total5": 11272.475
+        "total5": 17046.521
+      },
+      {
+        "id": "2412",
+        "name": "中華電",
+        "total5": 16577.01
       }
     ],
     "weakest": [
       {
         "id": "2891",
         "name": "中信金",
-        "total5": -188343.434
+        "total5": -194770.87099999998
       },
       {
-        "id": "4556",
-        "name": "旭然",
-        "total5": -143.463
+        "id": "2881",
+        "name": "富邦金",
+        "total5": -3077.317000000001
       },
       {
-        "id": "7556",
-        "name": "意德士",
-        "total5": -13.647
+        "id": "3711",
+        "name": "日月光投控",
+        "total5": -547.0170000000006
       }
     ]
   },
   "market_institution": {
-    "date": "20261222",
-    "foreign": -158.10879436,
-    "trust": -20.60027274,
-    "dealer": 0.11549297999999997,
-    "total": -178.59357412,
+    "date": "20261223",
+    "foreign": 104.3749307,
+    "trust": -95.1152929,
+    "dealer": -58.745293450000005,
+    "total": -49.48565565,
     "unit": "億元"
   },
   "market_regime": {
     "label": "偏空",
-    "score": -7,
-    "weight_breadth": -5,
-    "foreign": -158.10879436,
+    "score": -4,
+    "weight_breadth": -6,
+    "foreign": 104.3749307,
     "note": "權值股技術廣度＋TWSE 外資當日買賣超"
   },
   "decision_zones": {
     "進場觀察": [],
     "強勢續追": [
-      {
-        "id": "3680",
-        "name": "家登",
-        "score": 85,
-        "reasons": [
-          "綜合 85 分",
-          "法人近5日買超"
-        ],
-        "upside": 158.1633892076977
-      },
       {
         "id": "2382",
         "name": "廣達",
@@ -81,20 +71,20 @@
         "reasons": [
           "綜合 84 分",
           "法人近5日買超",
-          "基準目標尚有 125% 空間"
+          "基準目標尚有 122% 空間"
         ],
-        "upside": 124.82680628272256
+        "upside": 122.29678756476687
       },
       {
         "id": "2317",
         "name": "鴻海",
-        "score": 81,
+        "score": 76,
         "reasons": [
-          "綜合 81 分",
+          "綜合 76 分",
           "法人近5日買超",
-          "基準目標尚有 75% 空間"
+          "基準目標尚有 80% 空間"
         ],
-        "upside": 75.4628898379215
+        "upside": 80.25914195194213
       },
       {
         "id": "2308",
@@ -104,9 +94,9 @@
           "綜合 71 分",
           "法人近5日買超",
           "技術偏弱",
-          "基準目標尚有 38% 空間"
+          "基準目標尚有 48% 空間"
         ],
-        "upside": 38.0911018321743
+        "upside": 47.85511913343916
       },
       {
         "id": "2330",
@@ -115,34 +105,44 @@
         "reasons": [
           "法人近5日買超",
           "技術偏弱",
-          "基準目標尚有 79% 空間"
+          "基準目標尚有 86% 空間"
         ],
-        "upside": 78.87888811188813
-      },
-      {
-        "id": "7556",
-        "name": "意德士",
-        "score": 65,
-        "reasons": [
-          "法人近5日賣超",
-          "基準目標尚有 55% 空間"
-        ],
-        "upside": 55.19885944333329
+        "upside": 85.80882082324455
       }
     ],
     "過熱等待": [],
     "風險警戒": [
       {
-        "id": "2881",
-        "name": "富邦金",
-        "score": 30,
+        "id": "7556",
+        "name": "意德士",
+        "score": 56,
         "reasons": [
-          "綜合僅 30 分",
-          "法人近5日買超",
+          "法人近5日賣超",
           "技術偏弱",
-          "現價高於基準目標"
+          "基準目標尚有 62% 空間"
         ],
-        "upside": -25.15501562500001
+        "upside": 62.2533530543939
+      },
+      {
+        "id": "3711",
+        "name": "日月光投控",
+        "score": 55,
+        "reasons": [
+          "法人近5日賣超",
+          "技術偏弱",
+          "基準目標尚有 16% 空間"
+        ],
+        "upside": 16.3018882175227
+      },
+      {
+        "id": "3680",
+        "name": "家登",
+        "score": 53,
+        "reasons": [
+          "法人近5日賣超",
+          "技術偏弱"
+        ],
+        "upside": 169.9305050141259
       },
       {
         "id": "4556",
@@ -154,19 +154,19 @@
           "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -6.5329129170918705
+        "upside": -4.445023863569175
       },
       {
         "id": "2882",
         "name": "國泰金",
-        "score": 24,
+        "score": 26,
         "reasons": [
-          "綜合僅 24 分",
+          "綜合僅 26 分",
           "法人近5日買超",
           "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -17.25912408759125
+        "upside": -15.799957537154995
       },
       {
         "id": "5297",
@@ -180,54 +180,57 @@
         "upside": null
       },
       {
-        "id": "2891",
-        "name": "中信金",
-        "score": 8,
+        "id": "2881",
+        "name": "富邦金",
+        "score": 12,
         "reasons": [
-          "綜合僅 8 分",
+          "綜合僅 12 分",
           "法人近5日賣超",
           "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -35.14392014519056
+        "upside": -23.755609561752987
+      },
+      {
+        "id": "2891",
+        "name": "中信金",
+        "score": 12,
+        "reasons": [
+          "綜合僅 12 分",
+          "法人近5日賣超",
+          "技術偏弱",
+          "現價高於基準目標"
+        ],
+        "upside": -35.261413043478264
       }
     ],
     "中性等待": [
       {
         "id": "2412",
         "name": "中華電",
-        "score": 64,
+        "score": 62,
         "reasons": [
           "法人近5日買超",
           "技術偏多",
           "現價高於基準目標"
         ],
-        "upside": -7.97101338754973
-      },
-      {
-        "id": "3711",
-        "name": "日月光投控",
-        "score": 63,
-        "reasons": [
-          "法人近5日買超",
-          "技術偏弱"
-        ],
-        "upside": 8.826556603773582
+        "upside": -6.342181766090437
       },
       {
         "id": "2454",
         "name": "聯發科",
-        "score": 57,
+        "score": 47,
         "reasons": [
           "法人近5日買超",
+          "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -45.17629691689008
+        "upside": -41.71340811965811
       },
       {
         "id": "7887",
         "name": "宇川精材",
-        "score": 50,
+        "score": 47,
         "reasons": [
           "法人近5日買超",
           "技術偏弱"
@@ -238,13 +241,8 @@
   },
   "daily_brief": {
     "market": "偏空",
-    "headline": "市場偏空；外資 -158.1 億",
+    "headline": "市場偏空；外資 104.4 億",
     "leaders": [
-      {
-        "id": "3680",
-        "name": "家登",
-        "score": 85
-      },
       {
         "id": "2382",
         "name": "廣達",
@@ -253,24 +251,29 @@
       {
         "id": "2317",
         "name": "鴻海",
-        "score": 81
+        "score": 76
+      },
+      {
+        "id": "2308",
+        "name": "台達電",
+        "score": 71
       }
     ],
     "risks": [
       {
+        "id": "2881",
+        "name": "富邦金",
+        "score": 12
+      },
+      {
         "id": "2891",
         "name": "中信金",
-        "score": 8
+        "score": 12
       },
       {
         "id": "5297",
         "name": "廣化",
         "score": 18
-      },
-      {
-        "id": "2882",
-        "name": "國泰金",
-        "score": 24
       }
     ]
   },
@@ -282,12 +285,6 @@
       "change5": 19
     },
     {
-      "id": "2454",
-      "name": "聯發科",
-      "score": 57,
-      "change5": 18
-    },
-    {
       "id": "2308",
       "name": "台達電",
       "score": 71,
@@ -296,105 +293,111 @@
     {
       "id": "7887",
       "name": "宇川精材",
-      "score": 50,
-      "change5": 18
+      "score": 47,
+      "change5": 15
     },
     {
-      "id": "3680",
-      "name": "家登",
-      "score": 85,
-      "change5": 18
+      "id": "2882",
+      "name": "國泰金",
+      "score": 26,
+      "change5": 14
+    },
+    {
+      "id": "2454",
+      "name": "聯發科",
+      "score": 47,
+      "change5": 8
     }
   ],
   "finance_news": {
     "asia": [
       {
-        "title": "高價電子股倒一片　台股重挫1396點失守38000點",
-        "url": "https://www.cna.com.tw/news/afe/202612230156.aspx",
+        "title": "中嘉案宏泰公益信託承諾執行遭質疑　NCC：監理標準一致",
+        "url": "https://www.cna.com.tw/news/afe/202612230329.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 14:14:10 +0800",
+        "date": "Wed, 23 Dec 2026 20:10:19 +0800",
         "sentiment": "中性",
         "region": "asia"
       },
       {
-        "title": "台股跌1396.36點",
-        "url": "https://www.cna.com.tw/news/afe/202612230151.aspx",
+        "title": "財部：青安3.0一段式利率升至1.9%　補貼維持2碼",
+        "url": "https://www.cna.com.tw/news/afe/202612230326.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:59:59 +0800",
+        "date": "Wed, 23 Dec 2026 19:57:13 +0800",
+        "sentiment": "中性",
+        "region": "asia"
+      },
+      {
+        "title": "燁輝擬售印尼投資股權　估處分利益28.52億元",
+        "url": "https://www.cna.com.tw/news/afe/202612230322.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 19:38:04 +0800",
         "sentiment": "利空",
         "region": "asia"
       },
       {
-        "title": "提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
-        "url": "https://www.cna.com.tw/news/aopl/202612230147.aspx",
+        "title": "11月工業生產指數創高　經部：美方出口管制影響僅短期",
+        "url": "https://www.cna.com.tw/news/afe/202612230315.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:53:51 +0800",
+        "date": "Wed, 23 Dec 2026 19:24:49 +0800",
+        "sentiment": "利多",
+        "region": "asia"
+      },
+      {
+        "title": "普發1萬時程出爐　財部：5管道領取、1/20起分流登記",
+        "url": "https://www.cna.com.tw/news/afe/202612230309.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 18:57:35 +0800",
         "sentiment": "中性",
         "region": "asia"
       },
       {
-        "title": "台積電跌80元　台股重挫1396點終場失守38000點",
-        "url": "https://www.cna.com.tw/news/afe/202612230146.aspx",
+        "title": "AI利空頻傳台股重挫　新台幣逆勢收升2.4分",
+        "url": "https://www.cna.com.tw/news/afe/202612230302.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:51:49 +0800",
-        "sentiment": "利空",
-        "region": "asia"
-      },
-      {
-        "title": "免切晶圓即可完成量測　學研團隊先進封裝矽穿孔檢測技轉致茂",
-        "url": "https://www.cna.com.tw/news/afe/202612230133.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:10:19 +0800",
+        "date": "Wed, 23 Dec 2026 18:40:20 +0800",
         "sentiment": "中性",
         "region": "asia"
       },
       {
-        "title": "愛山林董事長祝文宇看明年房市起飛　喊股票換房地產",
-        "url": "https://www.cna.com.tw/news/afe/202612230117.aspx",
+        "title": "光隆精密攻AIDC應用　布局發動機鑄件和液冷電子水泵",
+        "url": "https://www.cna.com.tw/news/afe/202612230298.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:42:45 +0800",
+        "date": "Wed, 23 Dec 2026 18:28:12 +0800",
         "sentiment": "中性",
         "region": "asia"
       },
       {
-        "title": "經部明年加碼25.5億　助攻全台逾200處市場商圈硬體升級",
-        "url": "https://www.cna.com.tw/news/afe/202612230116.aspx",
+        "title": "中石化因應關廠　認列資產減損約42億元",
+        "url": "https://www.cna.com.tw/news/afe/202612230296.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:39:43 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "黃仁勳回任首訪談接班與晶片「只租不賣」　6大重點一次看",
-        "url": "https://www.cna.com.tw/news/aopl/202612230115.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:36:41 +0800",
+        "date": "Wed, 23 Dec 2026 18:24:08 +0800",
         "sentiment": "中性",
         "region": "asia"
       }
     ],
     "international": [
       {
-        "title": "美國加大晶片管制　創意：受影響營收估最多3%",
-        "url": "https://www.cna.com.tw/news/afe/202612230132.aspx",
+        "title": "北極星藥業售竹南廠　美國裁員北加州廠停產",
+        "url": "https://www.cna.com.tw/news/afe/202612230324.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:08:17 +0800",
+        "date": "Wed, 23 Dec 2026 19:42:08 +0800",
+        "sentiment": "利空",
+        "region": "international"
+      },
+      {
+        "title": "研調：下調2027年全球AI伺服器出貨年增率為28至29%",
+        "url": "https://www.cna.com.tw/news/afe/202612230279.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 17:57:31 +0800",
         "sentiment": "中性",
         "region": "international"
       },
       {
-        "title": "IMF批16億美元援助難解困　示警烏克蘭債務難以持續",
-        "url": "https://www.cna.com.tw/news/aopl/202612230088.aspx",
+        "title": "投資人關注美國晶片管制法案　亞股多收漲",
+        "url": "https://www.cna.com.tw/news/afe/202612230277.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 11:45:43 +0800",
-        "sentiment": "中性",
-        "region": "international"
-      },
-      {
-        "title": "美股夜盤複委託服務第2波　元大證、國泰證上線",
-        "url": "https://www.cna.com.tw/news/afe/202612230072.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 11:26:09 +0800",
+        "date": "Wed, 23 Dec 2026 17:52:27 +0800",
         "sentiment": "中性",
         "region": "international"
       },
@@ -413,144 +416,136 @@
         "date": "Tue, 22 Dec 2026 17:05:47 +0800",
         "sentiment": "中性",
         "region": "international"
-      },
-      {
-        "title": "Anthropic提出AI生物學假說　砸1億美元邀科學家驗證",
-        "url": "https://www.cna.com.tw/news/ait/202612180153.aspx",
-        "source": "中央社科技",
-        "date": "Fri, 18 Dec 2026 14:20:25 +0800",
-        "sentiment": "中性",
-        "region": "international"
       }
     ],
     "all": [
       {
-        "title": "高價電子股倒一片　台股重挫1396點失守38000點",
-        "url": "https://www.cna.com.tw/news/afe/202612230156.aspx",
+        "title": "中嘉案宏泰公益信託承諾執行遭質疑　NCC：監理標準一致",
+        "url": "https://www.cna.com.tw/news/afe/202612230329.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 14:14:10 +0800",
+        "date": "Wed, 23 Dec 2026 20:10:19 +0800",
         "sentiment": "中性",
         "region": "asia"
       },
       {
-        "title": "台股跌1396.36點",
-        "url": "https://www.cna.com.tw/news/afe/202612230151.aspx",
+        "title": "財部：青安3.0一段式利率升至1.9%　補貼維持2碼",
+        "url": "https://www.cna.com.tw/news/afe/202612230326.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:59:59 +0800",
+        "date": "Wed, 23 Dec 2026 19:57:13 +0800",
+        "sentiment": "中性",
+        "region": "asia"
+      },
+      {
+        "title": "北極星藥業售竹南廠　美國裁員北加州廠停產",
+        "url": "https://www.cna.com.tw/news/afe/202612230324.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 19:42:08 +0800",
+        "sentiment": "利空",
+        "region": "international"
+      },
+      {
+        "title": "燁輝擬售印尼投資股權　估處分利益28.52億元",
+        "url": "https://www.cna.com.tw/news/afe/202612230322.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 19:38:04 +0800",
         "sentiment": "利空",
         "region": "asia"
       },
       {
-        "title": "提前11秒偵測危險卻未示警　特斯拉Autopilot遭控失靈",
-        "url": "https://www.cna.com.tw/news/aopl/202612230147.aspx",
+        "title": "11月工業生產指數創高　經部：美方出口管制影響僅短期",
+        "url": "https://www.cna.com.tw/news/afe/202612230315.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:53:51 +0800",
+        "date": "Wed, 23 Dec 2026 19:24:49 +0800",
+        "sentiment": "利多",
+        "region": "asia"
+      },
+      {
+        "title": "普發1萬時程出爐　財部：5管道領取、1/20起分流登記",
+        "url": "https://www.cna.com.tw/news/afe/202612230309.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 18:57:35 +0800",
         "sentiment": "中性",
         "region": "asia"
       },
       {
-        "title": "台積電跌80元　台股重挫1396點終場失守38000點",
-        "url": "https://www.cna.com.tw/news/afe/202612230146.aspx",
+        "title": "AI利空頻傳台股重挫　新台幣逆勢收升2.4分",
+        "url": "https://www.cna.com.tw/news/afe/202612230302.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:51:49 +0800",
-        "sentiment": "利空",
-        "region": "asia"
-      },
-      {
-        "title": "免切晶圓即可完成量測　學研團隊先進封裝矽穿孔檢測技轉致茂",
-        "url": "https://www.cna.com.tw/news/afe/202612230133.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:10:19 +0800",
+        "date": "Wed, 23 Dec 2026 18:40:20 +0800",
         "sentiment": "中性",
         "region": "asia"
       },
       {
-        "title": "美國加大晶片管制　創意：受影響營收估最多3%",
-        "url": "https://www.cna.com.tw/news/afe/202612230132.aspx",
+        "title": "光隆精密攻AIDC應用　布局發動機鑄件和液冷電子水泵",
+        "url": "https://www.cna.com.tw/news/afe/202612230298.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 13:08:17 +0800",
+        "date": "Wed, 23 Dec 2026 18:28:12 +0800",
+        "sentiment": "中性",
+        "region": "asia"
+      },
+      {
+        "title": "中石化因應關廠　認列資產減損約42億元",
+        "url": "https://www.cna.com.tw/news/afe/202612230296.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 18:24:08 +0800",
+        "sentiment": "中性",
+        "region": "asia"
+      },
+      {
+        "title": "醫療機器人廠長聯科技24日登興櫃　拚2028年損平",
+        "url": "https://www.cna.com.tw/news/afe/202612230291.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 18:16:57 +0800",
+        "sentiment": "中性",
+        "region": "asia"
+      },
+      {
+        "title": "長興前11月獲利年增48%　蘇州子公司新產線2028年開出",
+        "url": "https://www.cna.com.tw/news/afe/202612230288.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 18:11:51 +0800",
+        "sentiment": "利多",
+        "region": "asia"
+      },
+      {
+        "title": "11月股災震撼市場　證券劃撥存款餘額失守4兆改寫今年新低",
+        "url": "https://www.cna.com.tw/news/afe/202612230286.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 18:09:46 +0800",
+        "sentiment": "中性",
+        "region": "asia"
+      },
+      {
+        "title": "AI熱潮帶動　114年電子商務交易金額突破9兆創新高",
+        "url": "https://www.cna.com.tw/news/afe/202612230284.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 18:06:42 +0800",
+        "sentiment": "利多",
+        "region": "asia"
+      },
+      {
+        "title": "研調：下調2027年全球AI伺服器出貨年增率為28至29%",
+        "url": "https://www.cna.com.tw/news/afe/202612230279.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 17:57:31 +0800",
         "sentiment": "中性",
         "region": "international"
       },
       {
-        "title": "愛山林董事長祝文宇看明年房市起飛　喊股票換房地產",
-        "url": "https://www.cna.com.tw/news/afe/202612230117.aspx",
+        "title": "投資人關注美國晶片管制法案　亞股多收漲",
+        "url": "https://www.cna.com.tw/news/afe/202612230277.aspx",
         "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:42:45 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "經部明年加碼25.5億　助攻全台逾200處市場商圈硬體升級",
-        "url": "https://www.cna.com.tw/news/afe/202612230116.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:39:43 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "黃仁勳回任首訪談接班與晶片「只租不賣」　6大重點一次看",
-        "url": "https://www.cna.com.tw/news/aopl/202612230115.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:36:41 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "台電2027年僱員招考584名額　起薪最高逾4萬元",
-        "url": "https://www.cna.com.tw/news/afe/202612230112.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:30:34 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "立院初審通過　國安基金可護盤規模翻倍至1兆元",
-        "url": "https://www.cna.com.tw/news/afe/202612230110.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:27:30 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "美晶片出口管制措施　施振榮：AI晶片都要靠台灣　影響應不大",
-        "url": "https://www.cna.com.tw/news/afe/202612230102.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:17:13 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "台灣三星首位女總經理　朴惠隣接任",
-        "url": "https://www.cna.com.tw/news/afe/202612230100.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:16:09 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "新台幣午盤貶2.3分　暫收33.143元",
-        "url": "https://www.cna.com.tw/news/afe/202612230094.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:05:56 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "百億元補助地方治水　水利署：治理率年底升至47%",
-        "url": "https://www.cna.com.tw/news/afe/202612230093.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 12:04:54 +0800",
-        "sentiment": "中性",
-        "region": "asia"
-      },
-      {
-        "title": "IMF批16億美元援助難解困　示警烏克蘭債務難以持續",
-        "url": "https://www.cna.com.tw/news/aopl/202612230088.aspx",
-        "source": "中央社產經",
-        "date": "Wed, 23 Dec 2026 11:45:43 +0800",
+        "date": "Wed, 23 Dec 2026 17:52:27 +0800",
         "sentiment": "中性",
         "region": "international"
+      },
+      {
+        "title": "葉俊顯：台美關稅談判翻轉危機　傳產借力AI、非紅供應鏈升級",
+        "url": "https://www.cna.com.tw/news/afe/202612230267.aspx",
+        "source": "中央社產經",
+        "date": "Wed, 23 Dec 2026 17:30:06 +0800",
+        "sentiment": "中性",
+        "region": "asia"
       }
     ]
   },
@@ -560,12 +555,12 @@
       "name": "台積電",
       "market": "TWSE",
       "weight": true,
-      "close": 2145.0,
-      "change_pct": -2.277904328018221,
+      "close": 2065.0,
+      "change_pct": -3.7296037296037254,
       "eps_ttm": 98.27,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 147.405,
-      "pe": 21.83,
+      "pe": 21.02,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -693,37 +688,30 @@
       "trend": "空頭",
       "quarter_high": 2590.0,
       "quarter_low": 1960.0,
-      "buzz_score": 7,
+      "buzz_score": 14,
       "institution": {
         "foreign": {
-          "d1": -6569.925,
-          "d5": 2232.196,
-          "d20": -88885.693
+          "d1": -3410.843,
+          "d5": 2051.014,
+          "d20": -65324.884999999995
         },
         "trust": {
-          "d1": 343.492,
-          "d5": -888.1559999999998,
-          "d20": 922.5749999999998
+          "d1": -66.728,
+          "d5": -1447.9959999999999,
+          "d20": -3935.553
         },
         "dealer": {
-          "d1": 744.831,
-          "d5": 7004.015,
-          "d20": 12988.890000000001
+          "d1": 437.84499999999997,
+          "d5": 4818.5070000000005,
+          "d20": 13865.631000000001
         },
-        "total5": 8348.055,
+        "total5": 5421.525000000001,
         "signal": "法人偏多",
-        "streak": "連賣1日",
-        "foreign_streak": "連賣1日",
-        "last_date": "2026-12-22"
+        "streak": "連賣2日",
+        "foreign_streak": "連賣2日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 1440.0,
-          "ma20": 1451.25,
-          "ma60": 1371.9166666666667,
-          "ma120": 1242.4583333333333
-        },
         {
           "date": "2025-11-27",
           "close": 1435.0,
@@ -2536,6 +2524,13 @@
           "ma20": 2152.75,
           "ma60": 2294.9166666666665,
           "ma120": 2347.875
+        },
+        {
+          "date": "2026-12-23",
+          "close": 2065.0,
+          "ma20": 2148.5,
+          "ma60": 2287.6666666666665,
+          "ma120": 2345.0
         }
       ],
       "news": [
@@ -2561,13 +2556,6 @@
           "sentiment": "中性"
         },
         {
-          "title": "台積電 109年6月營收1208.78億、年增40.77% - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QXFfdFY1SmRIaTFTSU9seklISUpDRkhibWJON1FxTmxzQk5iNXpISm9rdXVIQzZBaThlamN0TGV4eGd5NmpwS0hoelRha3FmQnVoX1dGY1otbHY3b19YTUtwbmRJdFZCdS16eGt6bG54SmJlLWNmQVZLMkZCQQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Fri, 10 Jul 2020 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
           "title": "台積電傳將自2023年起為蘋果代工iPhone 5G數據機 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QdlN6WlJnMmJSWFRZeHZCVmlxeU5PSTNWMTdOS194WWtES00xQlI4T2ZvM1FfWTIyLTI0bkJ3ZVZpVHFacE16RVZ0Z1huTHdwY241eXNwOWZPQzVVanE3VG1adFFZbXJLX0Vpdm5KYWhjcEgwa0RjbHpWR0hUUQ?oc=5",
           "source": "MoneyDJ / Google News",
@@ -2575,10 +2563,17 @@
           "sentiment": "中性"
         },
         {
-          "title": "台積電9/9~12參加里昂證券舉辦之海外法說會 - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vM2xWVVB2dVVtODZrdFFwNnhSRlc4UG9DTjNrYlJhUWpocnlSbzhLSzEyT0RaQU9tTXN2N0ZEN3Awby1jeXVuaDUzLVRpMnNSTmhnZjRlNHYxRjJPMjVGTVJ4Mmd4WVdYUGtmODFod0tBVkF4UXNyMHRDQnBzQQ?oc=5",
+          "title": "台積電 109年6月營收1208.78億、年增40.77% - 頭條新聞 - 新聞 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43QXFfdFY1SmRIaTFTSU9seklISUpDRkhibWJON1FxTmxzQk5iNXpISm9rdXVIQzZBaThlamN0TGV4eGd5NmpwS0hoelRha3FmQnVoX1dGY1otbHY3b19YTUtwbmRJdFZCdS16eGt6bG54SmJlLWNmQVZLMkZCQQ?oc=5",
           "source": "MoneyDJ / Google News",
-          "date": "Mon, 26 Aug 2019 07:00:00 GMT",
+          "date": "Fri, 10 Jul 2020 07:00:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "台積電發行116年度第1期無擔保普通公司債，合計69億元 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnZyYUl4M2JVLUU1WFpTY1U3RXB3VVJuZjdIcTdJM2JEbkI0QjU5dTJMdlFtQTNZdFNYRlNvZmJQaGVPdUhVUmFGb081TVhCa0RCa285OW9rdkt6YTRUYmpSZEEwZWFPUDZKc2VjTUR5M3IyRFBGeXcxT3VoWFhZbVdhUDZnWEl0VGdRbUh1c0dMdw?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 08:51:00 GMT",
           "sentiment": "中性"
         }
       ],
@@ -2988,9 +2983,9 @@
       "risk_reward": {
         "support": 1960.0,
         "resistance": 2590.0,
-        "upside_pct": 78.87888811188813,
-        "downside_pct": 8.624708624708624,
-        "rr": 9.1456872972973,
+        "upside_pct": 85.80882082324455,
+        "downside_pct": 5.084745762711865,
+        "rr": 16.87573476190476,
         "entry_low": 1940.4,
         "entry_high": 2018.8,
         "risk_note": "近季低點作風險參考；非自動停損價"
@@ -3004,9 +2999,9 @@
         "reasons": [
           "法人近5日買超",
           "技術偏弱",
-          "基準目標尚有 79% 空間"
+          "基準目標尚有 86% 空間"
         ],
-        "upside": 78.87888811188813
+        "upside": 85.80882082324455
       }
     },
     {
@@ -3014,12 +3009,12 @@
       "name": "鴻海",
       "market": "TWSE",
       "weight": true,
-      "close": 225.5,
-      "change_pct": -1.0964912280701733,
+      "close": 219.5,
+      "change_pct": -2.6607538802660757,
       "eps_ttm": 16.57,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 24.74476651560431,
-      "pe": 13.64,
+      "pe": 13.28,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -3147,37 +3142,30 @@
       "trend": "中性",
       "quarter_high": 266.5,
       "quarter_low": 201.0,
-      "buzz_score": 3,
+      "buzz_score": 21,
       "institution": {
         "foreign": {
-          "d1": -8239.321,
-          "d5": 8159.713,
-          "d20": 11732.424
+          "d1": -8561.453,
+          "d5": -12555.925,
+          "d20": 39749.420999999995
         },
         "trust": {
-          "d1": 10347.519,
-          "d5": 34738.88,
-          "d20": 29557.585000000003
+          "d1": 8329.087,
+          "d5": 42807.767,
+          "d20": 37783.543
         },
         "dealer": {
-          "d1": 151.313,
-          "d5": -3428.161,
-          "d20": -2554.006
+          "d1": 366.927,
+          "d5": 2523.28,
+          "d20": -377.26699999999994
         },
-        "total5": 39470.432,
-        "signal": "法人偏多",
-        "streak": "連買5日",
-        "foreign_streak": "連賣2日",
-        "last_date": "2026-12-22"
+        "total5": 32775.122,
+        "signal": "內資偏多",
+        "streak": "連買6日",
+        "foreign_streak": "連賣3日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 227.0,
-          "ma20": 240.825,
-          "ma60": 226.88333333333333,
-          "ma120": 199.22083333333333
-        },
         {
           "date": "2025-11-27",
           "close": 231.0,
@@ -4990,52 +4978,16 @@
           "ma20": 217.775,
           "ma60": 233.00833333333333,
           "ma120": 240.8375
+        },
+        {
+          "date": "2026-12-23",
+          "close": 219.5,
+          "ma20": 218.425,
+          "ma60": 232.4,
+          "ma120": 240.575
         }
       ],
-      "news": [
-        {
-          "title": "鴻海首度參展CES，秀AI與電動車垂直整合實力 - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaENZZ1FXWlRjb3J5elBrZElDNkt0cnVWVWZzWXhkVFN2T0V6YmIzd0Q0YmtKZUdkT3c2Qk00MzUwMTY1SlhEZW5RMVFDV1drMXlKT1pVYXdSUlY1LXdxTlNCOWZlMVhqbkJ1WUZ6V0FFeHlneFdZMjh3UEMtNGp2eW1BV1BabF80bmdweEwtekM3dw?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Mon, 21 Dec 2026 07:30:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "鴻海子公司處分與SK C&C合資公司，獲利估6.4億元 - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXhNb1pzSW1CMzlQTHlLX1lTa1NKZlE3QTdCY2IzVmIxTTYyc2JWM1hLeG16ejl5TDExTUlxSTItUDE2ZHEyWEJLNzE0M19CeURjVlk3QmstdWJ5NFFlUVFJNTF2TjJCU2Naa1gybVNOWEIxcmNPRk8zTlN6TTVvelJZbF9Wdzk4OVlyZXBFaVVPQQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Wed, 23 Dec 2026 00:41:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "鴻海 108年4月營收3797.86億、年增10.41% - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13R0diTktRSWF2dXRHZ2M4MHFnTmZ5X1hWTjhSUFpvVXNLUUJEd0lTdE84YnlBZzczMkRqRDB4NXdleXJseUJxNFd0VWhDeEpGbDZSTlktejdyWVdORTNyaEZucFBaR29pVnFfZ1JfSVV2VUoyZ2xnOE9QelVxQQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Fri, 10 May 2019 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "鴻海ESG成果再獲肯定，獲IR Impact四項大獎 - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVBiU3dsMEt1YWhoQnF3RjFQRjIyTk5KdElsZlliVUNMaDhRZWIzYTUxY0VyVjMzdmRLeTBIRm1hY0VxVUJMOXJEOEN3UVhtbUFmVWt4UVk2UlFpUENxdHAyZnpvdjBNS1JZYS1FRWZQRDNMc3NiN0tHYmJsTUl6dnFBdFFqWWVNbS1JaThlY2hhZw?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Tue, 22 Dec 2026 02:29:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "鴻海子公司斥5.9億元 注資綠能私募基金 - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14UkhlaUFhOS1SVzhrMFBUa0VNZGtKZ1ZrVWdsa21Rd1BveXk4NnlqQlBOQkZCMFdfa1lCSWRaZHpMdlZIbTJrN1BlaWFuWEQ2aEVGRGJyLUV6cV9yNUxFQzM5Q0xyYVM4c2xvWEt5d2wxZkpXOTFIWUJOWi1xdw?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Wed, 25 Jun 2025 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "鴻海 109年5月營收3869.81億、年增0.72% - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IUHotend1QW4yLWFGYmp4RlVUckR1ZDdlYzN1aDFRNTBaaU5nMzFoZGF6YVhtUHNTVHJ4dHpaRTIxVkRuaFFTRXI5TzZmdTNnZjBuWkZrTnA4Y293b0xiMm8zcUx2WDRsRzRJY2xOZTZ6V0FqcFQyYW1YLTRPQQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Fri, 05 Jun 2020 07:00:00 GMT",
-          "sentiment": "中性"
-        }
-      ],
+      "news": [],
       "news_score": 0,
       "links": {
         "財報狗": "https://statementdog.com/analysis/2317",
@@ -5046,10 +4998,10 @@
       },
       "score": {
         "fundamental": 21,
-        "chip": 25,
+        "chip": 20,
         "technical": 10,
         "valuation": 25,
-        "total": 81
+        "total": 76
       },
       "score_history": [
         {
@@ -5431,20 +5383,20 @@
         {
           "date": "2026-12-23",
           "fundamental": 21,
-          "chip": 25,
+          "chip": 20,
           "technical": 10,
           "valuation": 25,
-          "total": 81
+          "total": 76
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": 10,
+      "score_change_1d": -5,
+      "score_change_5d": 5,
       "risk_reward": {
         "support": 201.0,
         "resistance": 266.5,
-        "upside_pct": 75.4628898379215,
-        "downside_pct": 10.864745011086473,
-        "rr": 6.945665983041347,
+        "upside_pct": 80.25914195194213,
+        "downside_pct": 8.428246013667426,
+        "rr": 9.522638734297999,
         "entry_low": 198.99,
         "entry_high": 207.03,
         "risk_note": "近季低點作風險參考；非自動停損價"
@@ -5456,11 +5408,11 @@
       "decision": {
         "zone": "強勢續追",
         "reasons": [
-          "綜合 81 分",
+          "綜合 76 分",
           "法人近5日買超",
-          "基準目標尚有 75% 空間"
+          "基準目標尚有 80% 空間"
         ],
-        "upside": 75.4628898379215
+        "upside": 80.25914195194213
       }
     },
     {
@@ -5468,12 +5420,12 @@
       "name": "聯發科",
       "market": "TWSE",
       "weight": true,
-      "close": 3730.0,
-      "change_pct": -2.610966057441255,
+      "close": 3510.0,
+      "change_pct": -5.898123324396787,
       "eps_ttm": 62.35,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 93.525,
-      "pe": 60.0,
+      "pe": 56.46,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -5594,44 +5546,37 @@
         }
       ],
       "target_low": 1908.84525,
-      "target_base": 2044.9241250000002,
+      "target_base": 2045.8593750000002,
       "target_high": 2501.7937500000003,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
       "valuation_status": "估值偏熱",
-      "trend": "中性",
+      "trend": "空頭",
       "quarter_high": 5165.0,
       "quarter_low": 3115.0,
-      "buzz_score": 4,
+      "buzz_score": 7,
       "institution": {
         "foreign": {
-          "d1": 558.034,
-          "d5": 6434.634,
-          "d20": 1474.9619999999998
+          "d1": -53.565,
+          "d5": 6000.467,
+          "d20": 5174.17
         },
         "trust": {
-          "d1": -357.7,
-          "d5": -1671.097,
-          "d20": -1561.478
+          "d1": -638.301,
+          "d5": -2388.463,
+          "d20": -2889.9300000000003
         },
         "dealer": {
-          "d1": -11.827,
-          "d5": 645.753,
-          "d20": 647.2079999999999
+          "d1": -27.85,
+          "d5": 342.33,
+          "d20": 917.621
         },
-        "total5": 5409.29,
+        "total5": 3954.334,
         "signal": "法人偏多",
-        "streak": "連買5日",
-        "foreign_streak": "連買5日",
-        "last_date": "2026-12-22"
+        "streak": "連賣1日",
+        "foreign_streak": "連賣1日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 1300.0,
-          "ma20": 1242.5,
-          "ma60": 1330.8333333333333,
-          "ma120": 1337.0416666666667
-        },
         {
           "date": "2025-11-27",
           "close": 1340.0,
@@ -7444,12 +7389,19 @@
           "ma20": 3722.75,
           "ma60": 4051.6666666666665,
           "ma120": 4051.5833333333335
+        },
+        {
+          "date": "2026-12-23",
+          "close": 3510.0,
+          "ma20": 3716.0,
+          "ma60": 4023.75,
+          "ma120": 4045.4583333333335
         }
       ],
       "news": [
         {
-          "title": "聯發科 115年6月營收580.12億、年增2.80% - 台股 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nX25sbnQyVmRXWFBzM3VzWFJNYmh0NHRidWlnTkpPZUR0RGcwNU9uQ0phaWwzQ2lLS1dQaEFiYmZyOF9aOEkzZUd6R0MwZGs0elcxMU5HdkJSM1RGNHhXREY2Vk9abWxLOVdmN0wxVEwxN19jZ3JjNmFBWQ?oc=5",
+          "title": "聯發科 115年6月營收580.12億、年增2.80% - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4SWpCVERacFVBYWdDNkdvZ0VVRmNnT3c4N3lINEpqbTR2Y1BPVTJRM1VlaHFnY3dtMVJvREZZWlNFQnVZQXQ5cFJHMG9TNGRIbmFDOXVacGFVcWZzZFpCT2pSV09CYkZnZ0ozRTZsM255Y3dyd2ZfRXlObEtJQQ?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Fri, 10 Jul 2026 07:00:00 GMT",
           "sentiment": "中性"
@@ -7462,13 +7414,6 @@
           "sentiment": "中性"
         },
         {
-          "title": "野村亞洲科技主動式ETF基金基金持有聯發科(2454)明細 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mdVBISGg2bDJRN01qVXBSb0k4S3hRRWhnZ1BIU3Zrd0NmNUxCOEZPd3gzSUdUR3NiZXJqVXAtYlVSbkVQRFdUZVA2YllULWp5TV9nc3FFcC1xZUZrVnNscGd6TGpBR2h5SVpzdlFyZ2l6VDg?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Mon, 21 Dec 2026 17:08:20 GMT",
-          "sentiment": "中性"
-        },
-        {
           "title": "聯發科自結9月合併營收565.71億元，月增26.56% - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2OE1ad3NuU2pGVFZ0NmIxQVAxQ0hJLXM5cUlzUTJiR0N2U0toczVjekY0VVEyNTVUcThnSnpSaXdSY01iMmVwcHZQRHdsRmVYbkFuVi11WVI3ekhDNTlGb3ljZ3RjRDBXOExYSVZYRVVVYmk2ZEMyZUpJb2Q2UQ?oc=5",
           "source": "MoneyDJ / Google News",
@@ -7476,17 +7421,24 @@
           "sentiment": "中性"
         },
         {
-          "title": "聯發科 代重要子公司立錡科技股份有限公司公告董事會決議分派股利 - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBERGdMZW1sOFZvVGZoNFduSFlsNkJHSXJfeXBtU0hwR2VXQ2o2YnB5dEF6YTdoSXVLU1huSDJHUEJTcTQ4djU0YXkwZGE5T2h3M1NRZkc0TnBKUUpqbTVjbVlYeFppSmxMTlZZNk9UMHphbXg5QXpQTmlCY1lQZw?oc=5",
+          "title": "野村亞洲科技主動式ETF基金基金持有聯發科(2454)明細 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mdVBISGg2bDJRN01qVXBSb0k4S3hRRWhnZ1BIU3Zrd0NmNUxCOEZPd3gzSUdUR3NiZXJqVXAtYlVSbkVQRFdUZVA2YllULWp5TV9nc3FFcC1xZUZrVnNscGd6TGpBR2h5SVpzdlFyZ2l6VDg?oc=5",
           "source": "MoneyDJ / Google News",
-          "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "date": "Mon, 21 Dec 2026 17:08:20 GMT",
           "sentiment": "中性"
         },
         {
-          "title": "聯發科 113年11月營收452.42億、年增5.04% - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80alIwamx0MmFtVlBPelhJUEYtZmFYSm9pUFpkbE13TngxTHd5UUM5M09IVnZJSXJiYWlsTUdtNno4bzJuYTVzaG54MnBsbXlMaGczcGhpbkdra1ViRHN5Z3M4ZVlyNnBjcDJKLWJhUGNSek1LUS1kWkxMS0JNUQ?oc=5",
+          "title": "聯發科：立錡科技股東會重要決議事項 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aaUQwUnpfQTFiRGNQSklHTnRoSEFrb1pWWW5BXzNkTktaMGlNdHQxaVBvOFFGcklKQXFwQlpWVnBxd1FqbFRfSlEzM3YtVHd2aEQwQ0piSVJPMktFVndmNlJRTWdDUHgzRHRDREtKRDNyQnVJc2MzaXF0MXlfUQ?oc=5",
           "source": "MoneyDJ / Google News",
-          "date": "Tue, 10 Dec 2024 08:00:00 GMT",
+          "date": "Mon, 29 Apr 2024 07:00:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "聯發科 公告本公司參與機構投資人說明會 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KR1VUWW9sMTN0M0RjanVFNXcyVDIzWm9xOFVNZnN5N1JiZ2VBUDREYmlFcC1VWnc1aElsTnk1ODhqNThSTzRJeFhKWERhR2ZtYWNPWWNnVzJxQ19VMnhVTTduZi1RSGQ4bi1Ma0tadEF6SWpzaGN4aTlQYlc2dw?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Tue, 10 Mar 2026 07:00:00 GMT",
           "sentiment": "中性"
         }
       ],
@@ -7501,9 +7453,9 @@
       "score": {
         "fundamental": 25,
         "chip": 22,
-        "technical": 10,
+        "technical": 0,
         "valuation": 0,
-        "total": 57
+        "total": 47
       },
       "score_history": [
         {
@@ -7886,18 +7838,18 @@
           "date": "2026-12-23",
           "fundamental": 25,
           "chip": 22,
-          "technical": 10,
+          "technical": 0,
           "valuation": 0,
-          "total": 57
+          "total": 47
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": 18,
+      "score_change_1d": -10,
+      "score_change_5d": 8,
       "risk_reward": {
         "support": 3115.0,
         "resistance": 5165.0,
-        "upside_pct": -45.17629691689008,
-        "downside_pct": 16.487935656836463,
+        "upside_pct": -41.71340811965811,
+        "downside_pct": 11.253561253561253,
         "rr": null,
         "entry_low": 3083.85,
         "entry_high": 3208.4500000000003,
@@ -7911,9 +7863,10 @@
         "zone": "中性等待",
         "reasons": [
           "法人近5日買超",
+          "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -45.17629691689008
+        "upside": -41.71340811965811
       }
     },
     {
@@ -7921,12 +7874,12 @@
       "name": "台達電",
       "market": "TWSE",
       "weight": true,
-      "close": 1060.0,
-      "change_pct": -4.504504504504503,
+      "close": 990.0,
+      "change_pct": -6.6037735849056585,
       "eps_ttm": 33.3,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 47.409414718090616,
-      "pe": 31.83,
+      "pe": 29.73,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -8046,7 +7999,7 @@
           "revenue": 71958955000.0
         }
       ],
-      "target_low": 1285.7433271546176,
+      "target_low": 1286.2174213017986,
       "target_base": 1463.7656794210477,
       "target_high": 2538.1815404697763,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
@@ -8054,37 +8007,30 @@
       "trend": "空頭",
       "quarter_high": 2115.0,
       "quarter_low": 864.0,
-      "buzz_score": 0,
+      "buzz_score": 4,
       "institution": {
         "foreign": {
-          "d1": -867.043,
-          "d5": 3194.8630000000003,
-          "d20": -4259.654
+          "d1": -880.004,
+          "d5": 559.372,
+          "d20": -3716.5950000000003
         },
         "trust": {
-          "d1": 65.929,
-          "d5": 2210.734,
-          "d20": -2899.283
+          "d1": -142.079,
+          "d5": 1738.588,
+          "d20": -4844.9529999999995
         },
         "dealer": {
-          "d1": -20.232999999999997,
-          "d5": -1411.4360000000001,
-          "d20": -1901.4840000000002
+          "d1": -0.556,
+          "d5": 42.26800000000001,
+          "d20": -1762.4200000000003
         },
-        "total5": 3994.1609999999996,
+        "total5": 2340.228,
         "signal": "法人偏多",
-        "streak": "連賣1日",
-        "foreign_streak": "連賣1日",
-        "last_date": "2026-12-22"
+        "streak": "連賣2日",
+        "foreign_streak": "連賣2日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 945.0,
-          "ma20": 948.95,
-          "ma60": 912.5,
-          "ma120": 716.8083333333333
-        },
         {
           "date": "2025-11-27",
           "close": 942.0,
@@ -9897,6 +9843,13 @@
           "ma20": 1073.5,
           "ma60": 1354.75,
           "ma120": 1569.7083333333333
+        },
+        {
+          "date": "2026-12-23",
+          "close": 990.0,
+          "ma20": 1070.25,
+          "ma60": 1339.5833333333333,
+          "ma120": 1561.7083333333333
         }
       ],
       "news": [
@@ -9922,17 +9875,17 @@
           "sentiment": "中性"
         },
         {
-          "title": "台達電Q4加速出貨- 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVJONkFiNktDUTZMLTlGMGVRbUxMdURLUzRmRGx3NGR4R3RZc0JSTEhRc0Q5SldrcElBa1Bmc2hTSEF4YWpLZUlBVkZIblF0T2dkSU9SNGtDWHFMSEU2aFZ5M3BFOXBWQ2IzMXpSNEV3LVQ3MTU4LUdDU09IQTc0UUdHR3kwQXB1eHA4b0JtQU5SUQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Fri, 16 Oct 2026 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
           "title": "台達電本公司代子公司Delta International Holding LimitedB.V.公告114年股東臨時會重要決議事項- 頭條新聞- 新聞",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LZnNWRmtvOXFKYVBLSmpzeTRqNms4UHZ1RkhFNVNjSjlRcHcwNFBPVGRUU2xxc3I2MURJa0trWFU3Y3VsYkVaNm8tT3JDRW90aEhLVWRuMC1Wb3lObDFaNTJtSVFBVE1HcDJCMTRpQnlQbTVXaGFRRzcxUk1lZw?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Wed, 29 Oct 2025 07:00:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "台達電Q4加速出貨- 新聞 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVJONkFiNktDUTZMLTlGMGVRbUxMdURLUzRmRGx3NGR4R3RZc0JSTEhRc0Q5SldrcElBa1Bmc2hTSEF4YWpLZUlBVkZIblF0T2dkSU9SNGtDWHFMSEU2aFZ5M3BFOXBWQ2IzMXpSNEV3LVQ3MTU4LUdDU09IQTc0UUdHR3kwQXB1eHA4b0JtQU5SUQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Fri, 16 Oct 2026 07:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -10349,9 +10302,9 @@
       "risk_reward": {
         "support": 864.0,
         "resistance": 2115.0,
-        "upside_pct": 38.0911018321743,
-        "downside_pct": 18.49056603773585,
-        "rr": 2.060028976637998,
+        "upside_pct": 47.85511913343916,
+        "downside_pct": 12.727272727272727,
+        "rr": 3.76004507477022,
         "entry_low": 855.36,
         "entry_high": 889.9200000000001,
         "risk_note": "近季低點作風險參考；非自動停損價"
@@ -10366,9 +10319,9 @@
           "綜合 71 分",
           "法人近5日買超",
           "技術偏弱",
-          "基準目標尚有 38% 空間"
+          "基準目標尚有 48% 空間"
         ],
-        "upside": 38.0911018321743
+        "upside": 47.85511913343916
       }
     },
     {
@@ -10376,12 +10329,12 @@
       "name": "廣達",
       "market": "TWSE",
       "weight": true,
-      "close": 286.5,
-      "change_pct": 0.3502626970227629,
+      "close": 289.5,
+      "change_pct": 1.0471204188481575,
       "eps_ttm": 25.759999999999998,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 38.64,
-      "pe": 11.69,
+      "pe": 11.81,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -10502,44 +10455,37 @@
         }
       ],
       "target_low": 592.3512000000001,
-      "target_base": 644.1288000000001,
-      "target_high": 816.4632,
+      "target_base": 643.5492,
+      "target_high": 816.0767999999999,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
       "valuation_status": "低於保守價",
       "trend": "中性",
       "quarter_high": 338.0,
       "quarter_low": 247.5,
-      "buzz_score": 0,
+      "buzz_score": 3,
       "institution": {
         "foreign": {
-          "d1": -12523.235,
-          "d5": -45948.979,
-          "d20": -44614.019
+          "d1": -7004.012,
+          "d5": -53220.494,
+          "d20": -50423.781
         },
         "trust": {
-          "d1": 15484.809,
-          "d5": 57751.056000000004,
-          "d20": 62817.916000000005
+          "d1": 15449.531,
+          "d5": 72176.475,
+          "d20": 76641.926
         },
         "dealer": {
-          "d1": -963.4089999999999,
-          "d5": -529.6019999999999,
-          "d20": 2892.853
+          "d1": -505.68,
+          "d5": -1909.4599999999998,
+          "d20": 1448.557
         },
-        "total5": 11272.475,
+        "total5": 17046.521,
         "signal": "內資偏多",
-        "streak": "連買12日",
-        "foreign_streak": "連賣4日",
-        "last_date": "2026-12-22"
+        "streak": "連買13日",
+        "foreign_streak": "連賣5日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 279.5,
-          "ma20": 284.0,
-          "ma60": 283.06666666666666,
-          "ma120": 279.7416666666667
-        },
         {
           "date": "2025-11-27",
           "close": 281.5,
@@ -12352,6 +12298,13 @@
           "ma20": 271.65,
           "ma60": 296.26666666666665,
           "ma120": 315.79583333333335
+        },
+        {
+          "date": "2026-12-23",
+          "close": 289.5,
+          "ma20": 273.075,
+          "ma60": 295.4,
+          "ma120": 315.14166666666665
         }
       ],
       "news": [
@@ -12370,10 +12323,10 @@
           "sentiment": "中性"
         },
         {
-          "title": "廣達目標價 喊到425元(經濟日報，無內文) - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fWnB1bXpjaUFGbVoxZ0tNOExya1psc2Vyd3ctblVKQVdERTlUbFRKb05JdmJvcHowMnZ1akt4cUk1c25uUXJ6SndMU1c4QmJPNi04Rlp1RDFYZ1F5NHpVRUJ6TG04d2dTTXFzTW1HR2wtZ0VuNFpsQ29CQjdzUQ?oc=5",
+          "title": "廣達11月營收猛 寫兩個驚喜(經濟日報，無內文) - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVOXlhMkJxcWJEZTZNbld3UVBpNkttd000ZVlRbzZHSnhSOHEyd2w3YmFCT1ZmbTJyQ29POFBFc3VJV3VuOUZERkN0U1BQbEIzMHVTWk1ZM1BCZ2RKd2hoVkVTMXBycU9aN056aE9pdHgybVpNb3pnSlBocHc1Zw?oc=5",
           "source": "MoneyDJ / Google News",
-          "date": "Tue, 04 Mar 2025 08:00:00 GMT",
+          "date": "Wed, 09 Dec 2026 08:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -12384,17 +12337,17 @@
           "sentiment": "中性"
         },
         {
+          "title": "廣達 本公司董事會決議捐贈 - 台股 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6bVhsUVZJaU95MTZzMWtnNXJ1eU5LLXA2MHMtc0VXd0pIanIxcWlKd2ZfcDRxdHNZcWI2WHFQNnNNN2dZVy1oTHRNX0s5ZEZEdUsxQzloN0pkOWlCZlRMa3I4ZU5DWnhxSkNJT1BfZTVKdzE2MWZxRjhSRQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Tue, 15 Dec 2026 08:12:40 GMT",
+          "sentiment": "中性"
+        },
+        {
           "title": "廣達4月營收創歷史次高；前4月創同期新高 - 頭條新聞 - 新聞 - MoneyDJ",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53QmVZSkxuWGY2YWNwOW11QzFnM2NrdFh2VXFka0pNVy00WHNhc3lUSEljWFo4T1U1MEU4QUR1b05KWUVyZUZvTURNMThIeFNpMXBkb3JHX2RneklXMHJKUy1aZGxsTWdyWlBtcUNNNmpST1FuandFMG5QX0ZNUQ?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Fri, 08 May 2026 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "川普當選影響經濟？廣達林百里：會更好 - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kR2h2YUFEZGxxREJXRTZZXzNvYV83SWxycDNLcHB4VVNKWXEyd2V4Yi1MOEV3NUhkTy1EWG12RFBIZzFMVk9YLXNPWU12SjVtNnpyM0lTSFVsOE1aWk8zcWxiak1aN0lfMGFhX0wxa1VVcENaemFWQmVtNWp4UQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Fri, 15 Nov 2024 08:00:00 GMT",
           "sentiment": "中性"
         }
       ],
@@ -12804,9 +12757,9 @@
       "risk_reward": {
         "support": 247.5,
         "resistance": 338.0,
-        "upside_pct": 124.82680628272256,
-        "downside_pct": 13.612565445026178,
-        "rr": 9.169969230769235,
+        "upside_pct": 122.29678756476687,
+        "downside_pct": 14.507772020725387,
+        "rr": 8.42974285714286,
         "entry_low": 245.025,
         "entry_high": 254.925,
         "risk_note": "近季低點作風險參考；非自動停損價"
@@ -12820,9 +12773,9 @@
         "reasons": [
           "綜合 84 分",
           "法人近5日買超",
-          "基準目標尚有 125% 空間"
+          "基準目標尚有 122% 空間"
         ],
-        "upside": 124.82680628272256
+        "upside": 122.29678756476687
       }
     },
     {
@@ -12830,12 +12783,12 @@
       "name": "富邦金",
       "market": "TWSE",
       "weight": true,
-      "close": 128.0,
-      "change_pct": -1.158301158301156,
+      "close": 125.5,
+      "change_pct": -1.953125,
       "eps_ttm": 10.94,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 7.6579999999999995,
-      "pe": 12.7,
+      "pe": 12.45,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -12956,8 +12909,8 @@
         }
       ],
       "target_low": 87.53093999999999,
-      "target_base": 95.80157999999999,
-      "target_high": 117.78004,
+      "target_base": 95.68671,
+      "target_high": 117.722605,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
       "valuation_status": "估值偏熱",
       "trend": "偏弱",
@@ -12966,34 +12919,27 @@
       "buzz_score": 0,
       "institution": {
         "foreign": {
-          "d1": 4502.965,
-          "d5": 21824.808,
-          "d20": -1038.0689999999984
+          "d1": 5571.566,
+          "d5": 27532.709,
+          "d20": 10084.957000000002
         },
         "trust": {
-          "d1": -7427.469,
-          "d5": -20980.86,
-          "d20": -18091.191000000003
+          "d1": -7319.113,
+          "d5": -31048.228000000003,
+          "d20": -25525.390000000003
         },
         "dealer": {
-          "d1": 178.962,
-          "d5": 3903.343,
-          "d20": 8253.792
+          "d1": 243.171,
+          "d5": 438.20200000000006,
+          "d20": 8602.375
         },
-        "total5": 4747.290999999999,
-        "signal": "法人偏多",
-        "streak": "連賣1日",
-        "foreign_streak": "連買4日",
-        "last_date": "2026-12-22"
+        "total5": -3077.317000000001,
+        "signal": "法人偏空",
+        "streak": "連賣2日",
+        "foreign_streak": "連買5日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 93.2,
-          "ma20": 91.35499999999999,
-          "ma60": 89.25333333333333,
-          "ma120": 87.19833333333332
-        },
         {
           "date": "2025-11-27",
           "close": 93.9,
@@ -14806,6 +14752,13 @@
           "ma20": 129.475,
           "ma60": 145.90833333333333,
           "ma120": 140.00833333333333
+        },
+        {
+          "date": "2026-12-23",
+          "close": 125.5,
+          "ma20": 129.125,
+          "ma60": 145.45,
+          "ma120": 139.975
         }
       ],
       "news": [
@@ -14824,7 +14777,7 @@
           "sentiment": "中性"
         },
         {
-          "title": "富邦金115年度第二期無擔保普通公司債12/30交付 - 頭條新聞 - 新聞 - MoneyDJ",
+          "title": "富邦金115年度第二期無擔保普通公司債12/30交付 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQamdOcU9QSVo3Yzl1ekZRZVFxVnFxZVptMDQ3enJNby1yaTRUdHNuTHNpenpSaEt0dXFEY3RiSy1Fd1E3dWJfSWdKS2hDY2xWVFlJMWZtX2c4eFliaVMyeVU4dkFZUUFaaENXQXN1RGFUbk9MUlhvbFNuWHVibHBaNkRKUi1HY0o1ZzlqRHp4U3dTQQ?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Wed, 23 Dec 2026 01:31:00 GMT",
@@ -14838,18 +14791,18 @@
           "sentiment": "中性"
         },
         {
-          "title": "富邦金 富邦金控代富邦期貨公告現金增資認股基準日 - 台股 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mRTZVVm03QTZ5ckxYS2w2d3NyNkx1UXU1cjdNLTRkZHBITXFmX3A0UHhEMmwxWllOUS1sbW03blVjTHZ5VlpWRDZpc19LZWFESXVwdXRQQVVpSzlhRTQ1WndRRnZnaGxtbDlKSFNjajFXb3FWOHd6eFRSYw?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Mon, 21 Dec 2026 08:48:45 GMT",
-          "sentiment": "中性"
-        },
-        {
           "title": "富邦金：富邦產險董事會通過與清華大學五道口金融學院簽署合作協定 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtc0FFUko5dVZBSlVWTEtUTUMtYlhrb1BtbmxCdm9kZkh2cmhpWUZZQjBfUldDVkVGZ3YwNFJzSmNCcGVVTW5IVUUzZHNOOVdJXzRaRDZrUTBic201cFJWd3NjVVkyaGo5U0dMZHRPQmI2VFJGVlBYNHliRVpWUQ?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Fri, 30 Dec 2016 08:00:00 GMT",
           "sentiment": "利多"
+        },
+        {
+          "title": "富邦金 富邦金控代富邦期貨公告現金增資認股基準日 - 台股 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mRTZVVm03QTZ5ckxYS2w2d3NyNkx1UXU1cjdNLTRkZHBITXFmX3A0UHhEMmwxWllOUS1sbW03blVjTHZ5VlpWRDZpc19LZWFESXVwdXRQQVVpSzlhRTQ1WndRRnZnaGxtbDlKSFNjajFXb3FWOHd6eFRSYw?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Mon, 21 Dec 2026 08:48:45 GMT",
+          "sentiment": "中性"
         }
       ],
       "news_score": 1,
@@ -14862,10 +14815,10 @@
       },
       "score": {
         "fundamental": 5,
-        "chip": 22,
+        "chip": 4,
         "technical": 3,
         "valuation": 0,
-        "total": 30
+        "total": 12
       },
       "score_history": [
         {
@@ -15247,19 +15200,19 @@
         {
           "date": "2026-12-23",
           "fundamental": 5,
-          "chip": 22,
+          "chip": 4,
           "technical": 3,
           "valuation": 0,
-          "total": 30
+          "total": 12
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": -2,
+      "score_change_1d": -18,
+      "score_change_5d": -20,
       "risk_reward": {
         "support": 113.0,
         "resistance": 164.5,
-        "upside_pct": -25.15501562500001,
-        "downside_pct": 11.71875,
+        "upside_pct": -23.755609561752987,
+        "downside_pct": 9.9601593625498,
         "rr": null,
         "entry_low": 111.87,
         "entry_high": 116.39,
@@ -15272,12 +15225,12 @@
       "decision": {
         "zone": "風險警戒",
         "reasons": [
-          "綜合僅 30 分",
-          "法人近5日買超",
+          "綜合僅 12 分",
+          "法人近5日賣超",
           "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -25.15501562500001
+        "upside": -23.755609561752987
       }
     },
     {
@@ -15285,12 +15238,12 @@
       "name": "國泰金",
       "market": "TWSE",
       "weight": true,
-      "close": 95.9,
-      "change_pct": -0.6217616580310836,
+      "close": 94.2,
+      "change_pct": -1.7726798748696537,
       "eps_ttm": 9.16,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 6.412,
-      "pe": 11.26,
+      "pe": 11.06,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -15410,45 +15363,38 @@
           "revenue": 15341745000.0
         }
       ],
-      "target_low": 72.79222999999999,
-      "target_base": 79.3485,
-      "target_high": 95.73116,
+      "target_low": 72.7762,
+      "target_base": 79.31644,
+      "target_high": 95.71513,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
-      "valuation_status": "估值偏熱",
+      "valuation_status": "接近樂觀價",
       "trend": "偏弱",
       "quarter_high": 118.0,
       "quarter_low": 85.9,
       "buzz_score": 0,
       "institution": {
         "foreign": {
-          "d1": -8837.989,
-          "d5": -20895.5,
-          "d20": 95079.075
+          "d1": -10553.472,
+          "d5": -27738.565,
+          "d20": 73601.688
         },
         "trust": {
-          "d1": 9302.592,
-          "d5": 26965.665,
-          "d20": -127492.05900000001
+          "d1": 9003.754,
+          "d5": 36636.825000000004,
+          "d20": -105178.347
         },
         "dealer": {
-          "d1": 162.285,
-          "d5": 3569.19,
-          "d20": 6860.068
+          "d1": 55.28999999999999,
+          "d5": 1211.716,
+          "d20": 6743.196
         },
-        "total5": 9639.355,
+        "total5": 10109.976,
         "signal": "內資偏多",
-        "streak": "連買4日",
-        "foreign_streak": "連賣3日",
-        "last_date": "2026-12-22"
+        "streak": "連賣1日",
+        "foreign_streak": "連賣4日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 65.8,
-          "ma20": 64.69,
-          "ma60": 64.945,
-          "ma120": 64.43833333333333
-        },
         {
           "date": "2025-11-27",
           "close": 65.8,
@@ -17261,14 +17207,35 @@
           "ma20": 97.10499999999999,
           "ma60": 106.49166666666666,
           "ma120": 104.21499999999999
+        },
+        {
+          "date": "2026-12-23",
+          "close": 94.2,
+          "ma20": 96.78999999999999,
+          "ma60": 106.20333333333333,
+          "ma120": 104.18083333333334
         }
       ],
       "news": [
+        {
+          "title": "國泰金訂6/27舉辦電話會議說明國壽106年度隱含價值 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HZUxXWlZMZGpFcGxJRUNlbXpoR3ZqNmRNSWF1em0zUlFUWlRqWkhiNkpTMXBvRXg5TGdzVVdRQ29SU1JZZkxvOUpPalAzelhTTDBmMFpKRERDSThFZmpXMDIyUDkydWRBQVV5eFF3bWZFRWxYbElSOUFSSzdQUQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Tue, 19 Jun 2018 07:00:00 GMT",
+          "sentiment": "中性"
+        },
         {
           "title": "國泰金 代陸家嘴國泰人壽公告陽光-寧波前灣基礎設施債權投資計畫投資內容異動 - 台股 - 新聞 - MoneyDJ",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vTXJhY1JSR2lSOW1lZUNvSEFPaC0tSlV0ZkdxLWVZVDA3QXJlbE9OWWtPeE8tQkYwaGJSeURrV3ZEM2lUMG1DRklnYmM4SGp4bmVZX2QtblppdTQ2WEdFd1VXQ0FpWlZlT1dzS0Fwb0dHbGF4T2FscWIxVQ?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Fri, 25 Jul 2025 07:00:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "國泰金 公告本公司受邀參加高盛證券舉辦之線上投資人會議 - 台股 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ebjc0OXhzbDlvZl9Yc05WeUFZOTRvM3BXdXJHb05XWnFDR3ZtNlFrV1RUQnJWY3VxUW4yZ0U4M1BjaWxIVTcxWGRuMmtTdC1GNWl0MkhubGVaNEVyVmtra0NOeEhvbS15ZXRGWF8wNjFwVUpETGs4OUFqRQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Mon, 22 Jun 2026 07:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -17279,35 +17246,21 @@
           "sentiment": "中性"
         },
         {
+          "title": "國泰金代子公司國泰投信公告取得非簽證會計師出具內部控制制度專案審查報告- 頭條新聞- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNnp5RzlxV2lVOTZYWkcxd3hfMFNpSmVrWGxHcHN0N1RUclFiRmVGOGhyV2dpVEZUekpJS0trd3lHM2JYQnRPZXpaWUtoenRDTGJvZVFqbGQ0b2NiUlVxZGFxME5rY1R0OFl5UVQ5UGw2cERscDgwT3J6NnJVdGdOY3RGSlVHeF9xOWFVdzVjUGpNQQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 10:04:00 GMT",
+          "sentiment": "中性"
+        },
+        {
           "title": "國泰金：國泰投顧發言人由黃若蘭擔任 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PNXlsQXI5WHlZTjVGeFpIZkVJUmtjSzdlcnFyTXhJSm9BOFg4b2dfaENwV2YwcHVaa0NQYkFkN09GaWw3dlctTkZkVGt0d3ZpVnJzT05UQkZIUzg1YVlRY25wOVFfenpjamxIX3JDZEpRRUxFMC1VV3dnQ1FPUQ?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Tue, 25 Sep 2018 07:00:00 GMT",
           "sentiment": "中性"
-        },
-        {
-          "title": "國泰金 115年11月營收153.42億、年減73.85% - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfV2xRSmdqSVlvNWp3OG9LYTl2c2ZUZjd4akhCTk9TZU1wYjJGQ0k5aWNCTE43ZXJLRU1WcHJQc2hYS3ZnTEFZUlhsWGFvcEVWUEpTejN0NlVodUFkcmtNZ1BrdVlwcFUzWlVfdmhqU3U4MUt2X1NXeWZKQUV6dw?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "國泰金首季獲利年增逾七成，EPS 1.72元 - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tdFpDdW54LTNNc3hGdjNpbTd2LUNIaER5SG1pNlRHRXZrdjJCbk52RkVEM3dvUE83X1BzdUlSZXV1NzU5WUcxTnhBSG1YWDBrc2VuNHlZODJiUXJrNDdkQ1pZVktEelQtZ3RQc21rRVoyRHFkTjZNVU5PV1VLUQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Fri, 10 Apr 2020 07:00:00 GMT",
-          "sentiment": "利多"
-        },
-        {
-          "title": "國泰金11/11參加BofA證舉辦之法說會 - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWUFKajlzdHlhY2JQdmQySVVfZkh5aTh5LU96R3BmLUZCbmpYRnF0Wkx6Rnk5SkR0eWhQZ3lhYkJ5a3FUZWxuQ1VBQXRpeDh5ay1fT1U3Rk1BdmZyRDNSQ0xEOE1wbkpsX3ctME1qWUFIZkNfbTNZckhPNXBaaTVmWU1Bal9TbFh3ekdpeG9aNGdzQQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "sentiment": "中性"
         }
       ],
-      "news_score": 1,
+      "news_score": 0,
       "links": {
         "財報狗": "https://statementdog.com/analysis/2882",
         "CMoney": "https://www.cmoney.tw/forum/popular/buzz?tab=popular",
@@ -17319,8 +17272,8 @@
         "fundamental": 1,
         "chip": 20,
         "technical": 3,
-        "valuation": 0,
-        "total": 24
+        "valuation": 2,
+        "total": 26
       },
       "score_history": [
         {
@@ -17704,17 +17657,17 @@
           "fundamental": 1,
           "chip": 20,
           "technical": 3,
-          "valuation": 0,
-          "total": 24
+          "valuation": 2,
+          "total": 26
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": 12,
+      "score_change_1d": 2,
+      "score_change_5d": 14,
       "risk_reward": {
         "support": 85.9,
         "resistance": 118.0,
-        "upside_pct": -17.25912408759125,
-        "downside_pct": 10.427528675703858,
+        "upside_pct": -15.799957537154995,
+        "downside_pct": 8.811040339702757,
         "rr": null,
         "entry_low": 85.04100000000001,
         "entry_high": 88.477,
@@ -17727,12 +17680,12 @@
       "decision": {
         "zone": "風險警戒",
         "reasons": [
-          "綜合僅 24 分",
+          "綜合僅 26 分",
           "法人近5日買超",
           "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -17.25912408759125
+        "upside": -15.799957537154995
       }
     },
     {
@@ -17740,12 +17693,12 @@
       "name": "中信金",
       "market": "TWSE",
       "weight": true,
-      "close": 55.1,
-      "change_pct": -0.3616636528028905,
+      "close": 55.2,
+      "change_pct": 0.1814882032667997,
       "eps_ttm": 4.2,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 2.94,
-      "pe": 13.37,
+      "pe": 13.4,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -17867,43 +17820,36 @@
       ],
       "target_low": 34.31715,
       "target_base": 35.7357,
-      "target_high": 40.3221,
+      "target_high": 40.278,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
       "valuation_status": "估值偏熱",
       "trend": "偏弱",
       "quarter_high": 80.6,
       "quarter_low": 50.6,
-      "buzz_score": 2,
+      "buzz_score": 1,
       "institution": {
         "foreign": {
-          "d1": 99681.615,
-          "d5": 384939.972,
-          "d20": 420864.189
+          "d1": 110097.486,
+          "d5": 466768.929,
+          "d20": 535221.0700000001
         },
         "trust": {
-          "d1": -142946.475,
-          "d5": -585494.084,
-          "d20": -700959.811
+          "d1": -133073.457,
+          "d5": -670805.351,
+          "d20": -833521.312
         },
         "dealer": {
-          "d1": 842.78,
-          "d5": 12210.678,
-          "d20": 29364.001
+          "d1": 1397.525,
+          "d5": 9265.551,
+          "d20": 27408.921
         },
-        "total5": -188343.434,
+        "total5": -194770.87099999998,
         "signal": "法人偏空",
-        "streak": "連賣10日",
-        "foreign_streak": "連買6日",
-        "last_date": "2026-12-22"
+        "streak": "連賣11日",
+        "foreign_streak": "連買7日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 43.4,
-          "ma20": 42.7275,
-          "ma60": 42.54833333333333,
-          "ma120": 42.74125
-        },
         {
           "date": "2025-11-27",
           "close": 44.0,
@@ -19716,6 +19662,13 @@
           "ma20": 61.065,
           "ma60": 68.47833333333332,
           "ma120": 67.4025
+        },
+        {
+          "date": "2026-12-23",
+          "close": 55.2,
+          "ma20": 60.529999999999994,
+          "ma60": 68.25,
+          "ma120": 67.27083333333333
         }
       ],
       "news": [
@@ -19741,6 +19694,13 @@
           "sentiment": "中性"
         },
         {
+          "title": "中信金 代子公司中國信託商業銀行公告授信資產之轉讓 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXE1amN1RTdzT2diM0h0U1BlWTVqRDNERzVPWTdzTGRtMWNvMVI2MDdlbXp5emgzUEtJbFA0ZmhfWjR2WlplUFJITUhQQzJjTjdaQk1lMWtWSVA3ZzA5WV9NQ2VZUHl5UDNMZG1wWEVnWF8xUTdYZVZ6dlpUTkctMlp0VEx6LTVzSFN6TmFucEQxUQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Mon, 21 Dec 2026 09:09:00 GMT",
+          "sentiment": "中性"
+        },
+        {
           "title": "中信金 代子公司LH Financial Group Public Company Limited公... - 台股 - 新聞 - MoneyDJ",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1seGRxZkJDVXNsLWVHRjk0amNiVVg0M2xMbExsSkw1eVU1anVlcjZQOUhkeDVmWmEwTU1DS2dUZkZGcjNIZE1QWllVVXVIeDdrVUloR0prclpHbDVQdkhSVTdsR2FrWTZoTVZxQkY4S1U0ZGlWUVVsOVlpSQ?oc=5",
           "source": "MoneyDJ / Google News",
@@ -19752,13 +19712,6 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DTTVPYWhhN3dfT01jS1hGZDNSYmlZbXlWT2JKTTVMTjdjUmRyVk1zR0VNU2tmdGV1Qm4zYnF3cGVKOWZ0LTdwUTEwLWRwdy04QnBXR2FiRWxBeDRRU05NZjBPbE5vZVlsZUc5U1ppblptVENFdHE3Z3NqMGpaZw?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Thu, 27 Jun 2019 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "中信金 代子公司中國信託商業銀行公告授信資產之轉讓 - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXE1amN1RTdzT2diM0h0U1BlWTVqRDNERzVPWTdzTGRtMWNvMVI2MDdlbXp5emgzUEtJbFA0ZmhfWjR2WlplUFJITUhQQzJjTjdaQk1lMWtWSVA3ZzA5WV9NQ2VZUHl5UDNMZG1wWEVnWF8xUTdYZVZ6dlpUTkctMlp0VEx6LTVzSFN6TmFucEQxUQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Mon, 21 Dec 2026 09:09:00 GMT",
           "sentiment": "中性"
         }
       ],
@@ -19773,9 +19726,9 @@
       "score": {
         "fundamental": 1,
         "chip": 4,
-        "technical": 3,
+        "technical": 7,
         "valuation": 0,
-        "total": 8
+        "total": 12
       },
       "score_history": [
         {
@@ -20158,18 +20111,18 @@
           "date": "2026-12-23",
           "fundamental": 1,
           "chip": 4,
-          "technical": 3,
+          "technical": 7,
           "valuation": 0,
-          "total": 8
+          "total": 12
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": -2,
+      "score_change_1d": 4,
+      "score_change_5d": 2,
       "risk_reward": {
         "support": 50.6,
         "resistance": 80.6,
-        "upside_pct": -35.14392014519056,
-        "downside_pct": 8.166969147005444,
+        "upside_pct": -35.261413043478264,
+        "downside_pct": 8.333333333333336,
         "rr": null,
         "entry_low": 50.094,
         "entry_high": 52.118,
@@ -20182,12 +20135,12 @@
       "decision": {
         "zone": "風險警戒",
         "reasons": [
-          "綜合僅 8 分",
+          "綜合僅 12 分",
           "法人近5日賣超",
           "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -35.14392014519056
+        "upside": -35.261413043478264
       }
     },
     {
@@ -20195,12 +20148,12 @@
       "name": "日月光投控",
       "market": "TWSE",
       "weight": true,
-      "close": 530.0,
-      "change_pct": -3.284671532846717,
+      "close": 496.5,
+      "change_pct": -6.320754716981137,
       "eps_ttm": 17.55,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 26.325000000000003,
-      "pe": 30.42,
+      "pe": 28.5,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -20320,45 +20273,38 @@
           "revenue": 95029729000.0
         }
       ],
-      "target_low": 518.86575,
-      "target_base": 576.78075,
+      "target_low": 520.3136250000001,
+      "target_base": 577.4388750000002,
       "target_high": 954.939375,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
-      "valuation_status": "合理偏低",
+      "valuation_status": "低於保守價",
       "trend": "空頭",
       "quarter_high": 765.0,
       "quarter_low": 446.0,
       "buzz_score": 0,
       "institution": {
         "foreign": {
-          "d1": 131.439,
-          "d5": 11207.923,
-          "d20": -13434.686
+          "d1": 358.006,
+          "d5": 10190.859,
+          "d20": -6844.195000000001
         },
         "trust": {
-          "d1": -2356.38,
-          "d5": -10330.654,
-          "d20": 15663.080999999998
+          "d1": -3148.39,
+          "d5": -11314.707,
+          "d20": 6444.089999999998
         },
         "dealer": {
-          "d1": 24.246000000000002,
-          "d5": 1551.335,
-          "d20": -46.54899999999972
+          "d1": -54.287,
+          "d5": 576.831,
+          "d20": 346.05700000000024
         },
-        "total5": 2428.6039999999994,
-        "signal": "法人偏多",
-        "streak": "連賣1日",
-        "foreign_streak": "連買3日",
-        "last_date": "2026-12-22"
+        "total5": -547.0170000000006,
+        "signal": "法人偏空",
+        "streak": "連賣2日",
+        "foreign_streak": "連買4日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 217.5,
-          "ma20": 225.425,
-          "ma60": 191.40833333333333,
-          "ma120": 169.79583333333332
-        },
         {
           "date": "2025-11-27",
           "close": 230.5,
@@ -22171,21 +22117,28 @@
           "ma20": 531.375,
           "ma60": 605.4416666666667,
           "ma120": 612.5291666666667
+        },
+        {
+          "date": "2026-12-23",
+          "close": 496.5,
+          "ma20": 531.8,
+          "ma60": 602.1666666666666,
+          "ma120": 611.0
         }
       ],
       "news": [
-        {
-          "title": "日月光投控：子公司環勝電子董事長改由魏鎮炎擔任 - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0weFJyNVoxRFFOZGJIRUJxNHBFNXZLWk5KeWtsRlp2UFdVcjlZemdjSENxRW1uSlZfcFFIa1ktUTV2ejF0WEJoS1prNUhYYU1hTHBEaUw4Mm5VUWx2N0lVVjJ6U1E3RXRCNUZBczRFX2NUblh3UEFoQ0JlOXpOQQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Tue, 17 Jul 2018 07:00:00 GMT",
-          "sentiment": "中性"
-        },
         {
           "title": "日月光投控 代子公司矽品精密工業(股)公司公告取得營業用機器設備達十億元 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYXRMWFMyenktN2swYXB6Qm9Pb3ExSTU4X1VSMjRBcWh1Q2xJYUZkOHdSQy1vMW1jZDdSX29WRF94VDdodndIUGRVQmdtbXlJNlFxRmVaY1lwTTdlU0U5U2tCYVcxVTk3MThwNWJCMjk5QTZjU0JKSXlHTlktdkhsS3ZVNmVkWlNMeWZBaU5mZ2p6QQ?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Tue, 22 Dec 2026 08:54:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "日月光投控：子公司環勝電子董事長改由魏鎮炎擔任 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0weFJyNVoxRFFOZGJIRUJxNHBFNXZLWk5KeWtsRlp2UFdVcjlZemdjSENxRW1uSlZfcFFIa1ktUTV2ejF0WEJoS1prNUhYYU1hTHBEaUw4Mm5VUWx2N0lVVjJ6U1E3RXRCNUZBczRFX2NUblh3UEFoQ0JlOXpOQQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Tue, 17 Jul 2018 07:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -22196,6 +22149,13 @@
           "sentiment": "中性"
         },
         {
+          "title": "日月光投控代子公司日月光半導體製造(股)公司公告向拓和工程股份有限公司取得供營業用之廠務工程- 頭條新聞- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm9Sd0RTOGxvSVRQOUJSVlVGT3UwLWF2RVNDT1NoakpXQXRrcjR1UFhjQzBBdHBncFNGNjI2QWpOUEFUR1Qzek90VTdJUnI1MTYwREI4Q0NRQ0JJSHEzNEtmQmNVdjhmMmVtSVU4RGNieG9LeGxlRVhiNXFrbEw1QU1ZelU4U2VuYlVibS1IVG5EQQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 09:54:00 GMT",
+          "sentiment": "中性"
+        },
+        {
           "title": "日月光投控：子公司環電訂9/17為除息基準日 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5weFpQRUR6ekJOd1JPWlA3N2dwSEFqOUJuLVdOU1JQWUhRdVFZZ2lmYzlQYWU1QzA2NjU2akRoNEo5YU5CZUVzajFPczVWcUVyc1djVno3ZHoxWmx5RElPR2hEY1BXN1VvdDZJbEo4ell2OXdId0hWQ3IyNk9PZw?oc=5",
           "source": "MoneyDJ / Google News",
@@ -22203,21 +22163,14 @@
           "sentiment": "中性"
         },
         {
-          "title": "日月光投控南北擴產，明年先進封測營收拚倍增 - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMjh3d1R0TlZLdE5aZTQtYXd0aDNJRG1oeTdKVW5wdTJzOTY5M0RFNFRoUmpHbFBLTU90M3pUdGRzUk0tN3RCU0pkZjloWEplNmJvZVVya3RYVTlPLXlzUTU5TmlkYUFGdTdpcXNuVkZObXl6V1p2cERIcUFKdUxHY19qS0FQLUZVZ1ZmSUltZGd3UQ?oc=5",
+          "title": "日月光投控訂6/25召開股東常會 - 台股 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LUk9WMjVranlQNG9aNXcxRDMxWjhtZUhsRl90TG9IbVNFQ0E1YlUwUFRwX0RDd0hPVG9YZ0s0dVJ2NWdEWlo5QzNYeGJsOWFVUUU0T2MzZl9LU0JPMlVqeFFyRUtBcWRmdDdnMkNlVkRjRzBYcmhJdTB2OA?oc=5",
           "source": "MoneyDJ / Google News",
-          "date": "Mon, 21 Dec 2026 01:52:00 GMT",
-          "sentiment": "利多"
-        },
-        {
-          "title": "日月光投控自結第二季合併稅前獲利257.00億元 - 台股 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1OUVGLXBuX2Vib2xuak9nU1VzZURVakw4NDZlekFyeWJBd0NYLVdNZ3ZGVXBzMU81Z19ma3Z5bkNydV9XemkzaGNYZktXT3ZkT0d3cWxFRWdySm1kNGtmdHlmZVB1WTcwM0xGR015ck83UW9OQTVEdVBEYw?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Thu, 30 Jul 2026 07:00:00 GMT",
-          "sentiment": "利多"
+          "date": "Tue, 01 Apr 2025 07:00:00 GMT",
+          "sentiment": "中性"
         }
       ],
-      "news_score": 2,
+      "news_score": 0,
       "links": {
         "財報狗": "https://statementdog.com/analysis/3711",
         "CMoney": "https://www.cmoney.tw/forum/popular/buzz?tab=popular",
@@ -22227,10 +22180,10 @@
       },
       "score": {
         "fundamental": 25,
-        "chip": 22,
+        "chip": 7,
         "technical": 0,
-        "valuation": 16,
-        "total": 63
+        "valuation": 23,
+        "total": 55
       },
       "score_history": [
         {
@@ -22612,20 +22565,20 @@
         {
           "date": "2026-12-23",
           "fundamental": 25,
-          "chip": 22,
+          "chip": 7,
           "technical": 0,
-          "valuation": 16,
-          "total": 63
+          "valuation": 23,
+          "total": 55
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": 4,
+      "score_change_1d": -8,
+      "score_change_5d": -4,
       "risk_reward": {
         "support": 446.0,
         "resistance": 765.0,
-        "upside_pct": 8.826556603773582,
-        "downside_pct": 15.849056603773585,
-        "rr": 0.5569136904761903,
+        "upside_pct": 16.3018882175227,
+        "downside_pct": 10.171198388721049,
+        "rr": 1.6027500000000037,
         "entry_low": 441.54,
         "entry_high": 459.38,
         "risk_note": "近季低點作風險參考；非自動停損價"
@@ -22635,12 +22588,13 @@
         "issues": []
       },
       "decision": {
-        "zone": "中性等待",
+        "zone": "風險警戒",
         "reasons": [
-          "法人近5日買超",
-          "技術偏弱"
+          "法人近5日賣超",
+          "技術偏弱",
+          "基準目標尚有 16% 空間"
         ],
-        "upside": 8.826556603773582
+        "upside": 16.3018882175227
       }
     },
     {
@@ -22648,12 +22602,12 @@
       "name": "中華電",
       "market": "TWSE",
       "weight": true,
-      "close": 172.5,
-      "change_pct": 0.0,
+      "close": 169.5,
+      "change_pct": -1.7391304347826098,
       "eps_ttm": 5.45,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 5.93014575668572,
-      "pe": 31.65,
+      "pe": 31.1,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -22781,37 +22735,30 @@
       "trend": "強勢多頭",
       "quarter_high": 174.5,
       "quarter_low": 143.0,
-      "buzz_score": 0,
+      "buzz_score": 2,
       "institution": {
         "foreign": {
-          "d1": 933.103,
-          "d5": 7871.115,
-          "d20": 953.1300000000035
+          "d1": 2489.491,
+          "d5": 13855.039999999999,
+          "d20": 15064.038000000002
         },
         "trust": {
-          "d1": 369.379,
-          "d5": 4231.992,
-          "d20": 92220.545
+          "d1": 954.65,
+          "d5": 1520.385,
+          "d20": 76818.764
         },
         "dealer": {
-          "d1": 372.87,
-          "d5": 2040.37,
-          "d20": 5233.91
+          "d1": 137.254,
+          "d5": 1201.585,
+          "d20": 5132.104
         },
-        "total5": 14143.476999999999,
+        "total5": 16577.01,
         "signal": "法人偏多",
-        "streak": "連買17日",
-        "foreign_streak": "連買4日",
-        "last_date": "2026-12-22"
+        "streak": "連買18日",
+        "foreign_streak": "連買5日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 131.0,
-          "ma20": 131.6,
-          "ma60": 132.96666666666667,
-          "ma120": 132.95833333333334
-        },
         {
           "date": "2025-11-27",
           "close": 131.0,
@@ -24624,14 +24571,42 @@
           "ma20": 167.15,
           "ma60": 159.31666666666666,
           "ma120": 148.9
+        },
+        {
+          "date": "2026-12-23",
+          "close": 169.5,
+          "ma20": 167.45,
+          "ma60": 159.71666666666667,
+          "ma120": 149.13333333333333
         }
       ],
       "news": [
+        {
+          "title": "中華電 董事會通過重要人事案 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlB6MW9tWHVEVlpkR1R2c2FlQ3FJTlk4RGotUlNUOU54NFp1aTVxTlRsWUdqM3lUWXA2M3FUMVdEQVcxcjJOSU1pajMzZ0lxbkhxQUFHZHNJck51Wmpmb3FLRk9vSkhlQld2V0ZrU2I5V3MtdzZ6MkZlTkZZam10eElKcC05dVh6NzUyVm5WZEMwZw?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 07:54:00 GMT",
+          "sentiment": "中性"
+        },
         {
           "title": "中華電看資安防禦聚焦三重點 拓團隊規模迎商機 - 頭條新聞 - 新聞 - MoneyDJ",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1FVTDJEVDBRd0dzNE1Wc19zWGhaUDdSWFRaSHZ4bnRMX3hSTHFVS2RYUkRPQ2NGYTBRaFZLbEZRTXNwcTdtODVWc2tyWV9rUjJ0cVdnMzFwU243RnRaX3RTSV9XTVhlYXNMWWFoZ1N1blhmaFNwZng0Rm5ad1hIUTVIeWgyMmN3OHdRd21SSV9Pdw?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Wed, 23 Dec 2026 00:28:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "中華電代子公司智趣王數位科技(股)公司公告向中華電信(股)公司取得使用權資產- 頭條新聞- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRDd6anBpRHV6N1owRXZXODN1S3ZreWZ3ejJwVFNMWnFqSjYwb2RGUmU3SGxaQS1XVEdwVDdpcWVJMGh3VkRkRzZ3RXhpbmhqRFFrcWlUb2wtN3prMDNJUTNwSm9pQ205TlZLQ1NJQ3hpTHFRV08wb2NHTDlYTlZHaGNEbzY5bGU0UzRxX3g5ZGNZZw?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 07:24:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "中華電 108年3月營收171.83億、年減1.74% - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzZk55RzJvbVlsWmM3Zy1iM203S3lpcVdSN2F6Tk5MSXBuMmlEa2kzQmlENlVIMmJ5VjJCanRpOXlfYV93ZmFaUlFkUDdYRjVWZnJDOW5McGU1MXpwV044VGZSRTk2YnE4aTVtY3YzNTZ1VUQ1Q2ZOcTVCNkxYUQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 10 Apr 2019 07:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -24647,30 +24622,9 @@
           "source": "MoneyDJ / Google News",
           "date": "Tue, 01 Apr 2014 07:00:00 GMT",
           "sentiment": "中性"
-        },
-        {
-          "title": "中華電更新110年度股東會年報部分內容 - 台股 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80cEw2VVlMV1gwd1I1Q2dhSlE5aEtJZFo3d3JKMThRRGVDSGNmYkJKa01qSEJ5a3ZIQnRyUVU1NEp3Tzh5dTZ2ak5VeVBJNmEyajdUazV6eHdRMzg5czdOSGE0eEhPSEE2eEdZbG9fMEVvYnJkTkphYnBvZw?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Mon, 28 Nov 2022 08:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "中華電自結11月合併獲利28.2億元，每股盈餘0.36元 - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xQ1R4TnlqNE82SHR5LXdxc1ZMZGtEcFRJLXZ4WVRTc3hMeFVydWJDeFZWQ1JkNmYwZFZyajlzZ19pRjNpTnIxM3J2RWNEczEtQXpKemk3dTY1TUNKMHBtSEtiYXZCRDFXQmkwWlQxaVoxWGRMTEdoc3VsY2Q4UQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Tue, 10 Dec 2019 08:00:00 GMT",
-          "sentiment": "利多"
-        },
-        {
-          "title": "中華電董事會通過重要人事案 - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VTjI3MW5lYldZVGFRZFZPSUFUMVZDQWp0UFYzTFRvblZJQUhfSklaNDh5S2g4NkY1VGV4dVl5bnZtYTl5Mm1FYjRkSGw0ZlNjU21zRTNKenlka243VFZxUDJZZHJuMnRUTmNPeXF5dGRPczREdjFBSl9ocF83UQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Wed, 09 Aug 2017 07:00:00 GMT",
-          "sentiment": "中性"
         }
       ],
-      "news_score": 1,
+      "news_score": 0,
       "links": {
         "財報狗": "https://statementdog.com/analysis/2412",
         "CMoney": "https://www.cmoney.tw/forum/popular/buzz?tab=popular",
@@ -24681,9 +24635,9 @@
       "score": {
         "fundamental": 16,
         "chip": 25,
-        "technical": 23,
+        "technical": 21,
         "valuation": 0,
-        "total": 64
+        "total": 62
       },
       "score_history": [
         {
@@ -25066,18 +25020,18 @@
           "date": "2026-12-23",
           "fundamental": 16,
           "chip": 25,
-          "technical": 23,
+          "technical": 21,
           "valuation": 0,
-          "total": 64
+          "total": 62
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": 2,
+      "score_change_1d": -2,
+      "score_change_5d": 0,
       "risk_reward": {
         "support": 143.0,
         "resistance": 174.5,
-        "upside_pct": -7.97101338754973,
-        "downside_pct": 17.101449275362317,
+        "upside_pct": -6.342181766090437,
+        "downside_pct": 15.634218289085547,
         "rr": null,
         "entry_low": 141.57,
         "entry_high": 147.29,
@@ -25094,7 +25048,7 @@
           "技術偏多",
           "現價高於基準目標"
         ],
-        "upside": -7.97101338754973
+        "upside": -6.342181766090437
       }
     },
     {
@@ -25102,12 +25056,12 @@
       "name": "旭然",
       "market": "TPEx",
       "weight": false,
-      "close": 90.0,
-      "change_pct": -0.8810572687224627,
+      "close": 88.1,
+      "change_pct": -2.111111111111119,
       "eps_ttm": 1.54,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 1.8158743308066339,
-      "pe": 58.44,
+      "pe": 57.21,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -25228,7 +25182,7 @@
         }
       ],
       "target_low": 74.04227583864049,
-      "target_base": 84.12037837461732,
+      "target_base": 84.18393397619555,
       "target_high": 117.83208532604247,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
       "valuation_status": "接近樂觀價",
@@ -25238,9 +25192,9 @@
       "buzz_score": 0,
       "institution": {
         "foreign": {
-          "d1": -18.0,
-          "d5": -139.0,
-          "d20": 32.112
+          "d1": 8.0,
+          "d5": -228.0,
+          "d20": -98.888
         },
         "trust": {
           "d1": 0.0,
@@ -25248,24 +25202,17 @@
           "d20": 0.0
         },
         "dealer": {
-          "d1": -0.046,
-          "d5": -4.463,
-          "d20": 0.04300000000000051
+          "d1": -0.043,
+          "d5": -3.301,
+          "d20": 5.134781488891349e-16
         },
-        "total5": -143.463,
+        "total5": -231.30100000000002,
         "signal": "法人偏空",
-        "streak": "連賣1日",
-        "foreign_streak": "連賣1日",
-        "last_date": "2026-12-22"
+        "streak": "連買1日",
+        "foreign_streak": "連買1日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 24.0,
-          "ma20": 22.575,
-          "ma60": 22.705,
-          "ma120": 22.21625
-        },
         {
           "date": "2025-11-27",
           "close": 23.85,
@@ -27078,14 +27025,21 @@
           "ma20": 91.58500000000001,
           "ma60": 102.00333333333333,
           "ma120": 95.55833333333334
+        },
+        {
+          "date": "2026-12-23",
+          "close": 88.1,
+          "ma20": 92.455,
+          "ma60": 101.91166666666666,
+          "ma120": 95.6875
         }
       ],
       "news": [
         {
-          "title": "旭然 公告本公司現金增資認股基準日及相關事宜(補充公告發行價格) - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWpRaHVlbndOaDdULWlvYWRkX0RGWXd6aWkwTGlxQXYwcjhrSFZpYlc3eS1WamRnZXlDMzZYTkpxUTNBeC1Jd0xJMmM1OVRYZHN1OS1XWTVPazd5T0dCUWNMQUp0WjNBdk5ZOVFOaS1zZWlBWGlNRkZDTUVsTG5mRnVmdGVnR21DZGJ0Z3FJZXBtUQ?oc=5",
+          "title": "旭然 105年8月營收2503萬、年減17.75% - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZS0ZBMlMxUmJ5ckg5Z211UjEwM01NUGVmTGpvYi1nMEFyNGJsOS1xajMtQUNKVXRZaXA2WDhhWUp3dHpFWksxX0J5SlZrWU9RcGZqRVNTX2xQMWlhTXcxM2FJTDZhdEFlZVJXRnplRk9IVDkzSUZwY0VHdUNrQQ?oc=5",
           "source": "MoneyDJ / Google News",
-          "date": "Mon, 21 Dec 2026 07:09:00 GMT",
+          "date": "Sat, 10 Sep 2016 07:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -27093,6 +27047,13 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzZxaHF4eVg5ck9obEJOTGF0V2R0WExmT3ZNeDZ5bXFuRFFqNHZIQXNJWXkxMXhiLXV0TXNuenVlSFlELU1TSThNOE5QTlVpeFBpSjYzcmRVbnh4OVpYVlFnZEs5Sk5TcnNGYmhBamRsOGFDaXdsa1VGOGlzenZhRTBxa1ZicjQ4UUpvTmR1WFRMdw?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Mon, 21 Dec 2026 07:38:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "旭然 公告本公司現金增資認股基準日及相關事宜(補充公告發行價格) - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWpRaHVlbndOaDdULWlvYWRkX0RGWXd6aWkwTGlxQXYwcjhrSFZpYlc3eS1WamRnZXlDMzZYTkpxUTNBeC1Jd0xJMmM1OVRYZHN1OS1XWTVPazd5T0dCUWNMQUp0WjNBdk5ZOVFOaS1zZWlBWGlNRkZDTUVsTG5mRnVmdGVnR21DZGJ0Z3FJZXBtUQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Mon, 21 Dec 2026 07:09:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -27110,17 +27071,10 @@
           "sentiment": "中性"
         },
         {
-          "title": "證交所、櫃買中心12/23暫停先賣後買當日沖銷交易標的名單 - 頭條新聞 - 新聞 - MoneyDJ",
+          "title": "證交所、櫃買中心12/23暫停先賣後買當日沖銷交易標的名單 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQVk0VEQydXF1Ukd0dVQxX2NYRmF2dXBaYzdEY2R0Mm1uQTN3T0o2X3lvZ3BOVjlsSUlnOXNobEtwSU96MllPNmtjRlIxMHFHeXJIWlpiSUpISXExNkFZTGdlX3R1d2JNNldCQkFDZ192SkRheVlFOW9KbWNWZUFKNlU3dmF1SjNuNzVBQ3BuWW9XUQ?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Wed, 23 Dec 2026 00:22:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "證交所、櫃買中心9/16融資比率、融券保證金異動名單 - 台股 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aTUVSUEY5SnNHYUZZaVFlNXRnYmNTOXVTcFFWai1ReWNsMDhfaHJraU9fVlZzenkyUkpKSU1ObV94dWZGaC1BR2V6SDZVNzJQNFJGcXhzZ09zNkxxSWw0MzY4aGd4Ynd4Y3M5RElVVTRZUkd1X1AzNTB6RQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Wed, 16 Sep 2026 07:00:00 GMT",
           "sentiment": "中性"
         }
       ],
@@ -27530,8 +27484,8 @@
       "risk_reward": {
         "support": 62.7,
         "resistance": 149.0,
-        "upside_pct": -6.5329129170918705,
-        "downside_pct": 30.33333333333333,
+        "upside_pct": -4.445023863569175,
+        "downside_pct": 28.830874006810436,
         "rr": null,
         "entry_low": 62.073,
         "entry_high": 64.581,
@@ -27549,7 +27503,7 @@
           "技術偏弱",
           "現價高於基準目標"
         ],
-        "upside": -6.5329129170918705
+        "upside": -4.445023863569175
       }
     },
     {
@@ -27557,12 +27511,12 @@
       "name": "意德士",
       "market": "TPEx",
       "weight": false,
-      "close": 230.0,
-      "change_pct": 0.0,
+      "close": 220.0,
+      "change_pct": -4.347826086956519,
       "eps_ttm": 9.97,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 13.485356128434702,
-      "pe": 23.66,
+      "pe": 22.63,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -27687,15 +27641,15 @@
       "target_high": 399.3013949629515,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位",
       "valuation_status": "低於保守價",
-      "trend": "中性",
+      "trend": "偏弱",
       "quarter_high": 314.0,
       "quarter_low": 187.5,
       "buzz_score": 0,
       "institution": {
         "foreign": {
-          "d1": -5.0,
-          "d5": -13.0,
-          "d20": 26.855
+          "d1": -6.0,
+          "d5": -18.0,
+          "d20": 12.855
         },
         "trust": {
           "d1": 0.0,
@@ -27705,22 +27659,15 @@
         "dealer": {
           "d1": 0.0,
           "d5": -0.647,
-          "d20": -3.711
+          "d20": -2.642
         },
-        "total5": -13.647,
+        "total5": -18.647,
         "signal": "法人偏空",
-        "streak": "連賣6日",
-        "foreign_streak": "連賣6日",
-        "last_date": "2026-12-22"
+        "streak": "連賣7日",
+        "foreign_streak": "連賣7日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 162.5,
-          "ma20": 157.35,
-          "ma60": 165.68333333333334,
-          "ma120": 169.48333333333332
-        },
         {
           "date": "2025-11-27",
           "close": 163.0,
@@ -29533,6 +29480,13 @@
           "ma20": 224.525,
           "ma60": 245.94166666666666,
           "ma120": 244.3625
+        },
+        {
+          "date": "2026-12-23",
+          "close": 220.0,
+          "ma20": 224.925,
+          "ma60": 245.24166666666667,
+          "ma120": 243.8625
         }
       ],
       "news": [
@@ -29541,6 +29495,13 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UdnVERTJzVlEyb1BwVEhydmpEMFh4WlN1dDgxUWN3V1N3WURnc0FrdWg3bWhHQlVjNWphR1lTRFpBdE12VXZLM3hXazNEV1ktaHp4VXNQblFaLXZ5RzBSQzFnZnVYaUttYkc2YzZVNGR2aFcyRU8tMzl0d3BOdw?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Thu, 13 Jun 2024 07:00:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "國際財經新聞-內文 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGlSNlJiQnhqd3AwdjZrZktKNjdkUjUwaWd5VmxWOXpaVHgzRG1xeER2QnhzSDluLWZsdExjT0x6TEpJZXctWlFpM0pReVVfekprX2wzVnVNYUg2eTJBWVZMOWlyTXQtRHdOWG44ck8zdG0wRkRWalZfR1lNYWV5UWIyaExDMDczOHpvc1RNMUczREZMUGhaUHBhVUlVdlRoUFhfQy0yTUMtcDRhT1oyODFTT0xheHhaYWNvZ2NmYkVwVjE4N2RF?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Mon, 31 Aug 2026 07:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -29570,13 +29531,6 @@
           "source": "MoneyDJ / Google News",
           "date": "Wed, 08 Jul 2026 07:00:00 GMT",
           "sentiment": "中性"
-        },
-        {
-          "title": "證交所、櫃買中心7/7暫停先賣後買當日沖銷交易標的名單 - 台股 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xS2VnclFUclQ2a1FZVkZ5UWJZTm5ibnRwMHpZUUJvMGRZM0toZVI3MGs0M0I0cDBINFlMdlMxZGt5NjlXTzFKVmtJRVdkcTNESzlYMGtCX0xVWmhjbEFmcTE0VXlLdlZrWjhjcDlIV2VBMWtBUlRxQXZ4RQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Tue, 07 Jul 2026 07:00:00 GMT",
-          "sentiment": "中性"
         }
       ],
       "news_score": 0,
@@ -29590,9 +29544,9 @@
       "score": {
         "fundamental": 25,
         "chip": 3,
-        "technical": 12,
+        "technical": 3,
         "valuation": 25,
-        "total": 65
+        "total": 56
       },
       "score_history": [
         {
@@ -29975,19 +29929,19 @@
           "date": "2026-12-23",
           "fundamental": 25,
           "chip": 3,
-          "technical": 12,
+          "technical": 3,
           "valuation": 25,
-          "total": 65
+          "total": 56
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": -20,
+      "score_change_1d": -9,
+      "score_change_5d": -29,
       "risk_reward": {
         "support": 187.5,
         "resistance": 314.0,
-        "upside_pct": 55.19885944333329,
-        "downside_pct": 18.478260869565215,
-        "rr": 2.9872323934039198,
+        "upside_pct": 62.2533530543939,
+        "downside_pct": 14.772727272727273,
+        "rr": 4.214073129835895,
         "entry_low": 185.625,
         "entry_high": 193.125,
         "risk_note": "近季低點作風險參考；非自動停損價"
@@ -29997,12 +29951,13 @@
         "issues": []
       },
       "decision": {
-        "zone": "強勢續追",
+        "zone": "風險警戒",
         "reasons": [
           "法人近5日賣超",
-          "基準目標尚有 55% 空間"
+          "技術偏弱",
+          "基準目標尚有 62% 空間"
         ],
-        "upside": 55.19885944333329
+        "upside": 62.2533530543939
       }
     },
     {
@@ -30010,8 +29965,8 @@
       "name": "廣化",
       "market": "Emerging",
       "weight": false,
-      "close": 41.95,
-      "change_pct": -3.56321839080459,
+      "close": 40.1,
+      "change_pct": -4.41001191895114,
       "eps_ttm": 1.19,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 0.9657620223739648,
@@ -30131,9 +30086,9 @@
       "buzz_score": 0,
       "institution": {
         "foreign": {
-          "d1": -19.753,
-          "d5": -4.097000000000001,
-          "d20": -48.540000000000006
+          "d1": -16.0,
+          "d5": -64.094,
+          "d20": -39.776
         },
         "trust": {
           "d1": 0.0,
@@ -30145,20 +30100,13 @@
           "d5": 0.0,
           "d20": 0.0
         },
-        "total5": -4.097000000000001,
+        "total5": -64.094,
         "signal": "法人偏空",
-        "streak": "連賣1日",
-        "foreign_streak": "連賣1日",
-        "last_date": "2026-12-22"
+        "streak": "連賣2日",
+        "foreign_streak": "連賣2日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 27.75,
-          "ma20": 29.3525,
-          "ma60": 31.8925,
-          "ma120": 33.09291666666667
-        },
         {
           "date": "2025-11-27",
           "close": 27.45,
@@ -31971,14 +31919,49 @@
           "ma20": 47.8675,
           "ma60": 61.25333333333333,
           "ma120": 67.8525
+        },
+        {
+          "date": "2026-12-23",
+          "close": 40.1,
+          "ma20": 47.332499999999996,
+          "ma60": 60.735,
+          "ma120": 67.42333333333333
         }
       ],
       "news": [
         {
-          "title": "廣化 公告本公司法人董事代表人變動 - 頭條新聞 - 新聞",
+          "title": "廣化董事會決議辦理現增375萬股案，暫定每股40元 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcFFCNVNVX01aeWpCS1ZPb3BCR29qMHhlZ0hLOWFHRVZYeWxSYnJNVzFoZVBlTmFSWGw1Q05aX0tMaVdlY0REU0JkZ3JDZjFLbUtfUXBJeVdXWS1FX29Ycm5aOFdCbVNOTWVWWGo3TENXeHRlSzRIRGRORDMzd1NFcjFHcjdzdUlwdngzWlBHNWdYQQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 10:28:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "廣化公告本公司法人董事代表人變動- 新聞 - MoneyDJ",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZDBUSUVYbDdEa2FpVkZMa09yYl80aGhUb25oVVFQQmJXaVA3MUxsNnlYSmxCZ2lNQ2pfYWUwUXRFNzhSbGNPWXR0aUtWdUJhT0xtY2I4bUlTVFpzNkVOMUpUNzZVSzBrLUJoUUoyU081MUlmOHc0Rg?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "廣化公告本公司依公開發行公司資金貸與及背書保證處理準則第22條第1項第3款辦理- 台股- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVX3ozeUZ6M1lVbmdrYmxIcV9YQUo0d280U1lLTlViOHRFLThBRVJsSC1Scm5kclZMbXlmV08xWFJVUFRBallERy1KMXNhWHp2VmtsOURjdk1aRktWRS1GWmFmMWNLckxPbnFNZ1dDWjdtVU9uSU0taUhWZw?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 10:15:12 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "廣化 公告本公司董事會決議辦理限制員工權利新股收回註銷減資事宜 - 台股 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vbnVQNnlMbDJ4T0pibE9Qdl8zcTNaanBXVDRZTkk3OUZIQnFtZjQ0TlFxZDJXYmJRMEQ0am9jdXE2c0tBTzlRQlVueUJOTlpjOEh4blY4eG5uLVlaRVRfcGdBU1JjUm5FZFJIcTFLMmZLbVhJTlQ5bUpWdw?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 10:15:13 GMT",
+          "sentiment": "中性"
+        },
+        {
+          "title": "廣化股利：現金0.5元、股票0.7元 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sUHRudnpQazBET2stWHUwR1NUeFUzMWd1Q2JaMTZRU1JHSVZNZFdZdFZrWmJieHpWT2JrS1NUQWd3bi1mZjFXWXcteTNrNWFxQ21fQlJNTzctdEZnLVhKN0otWXZvUWd6N3lVRkl4djRPOXA4TXZLRV9RTnF6QQ?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Thu, 20 Apr 2023 07:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -31986,34 +31969,6 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUTFGUWRuaU1GckRZREdkZGtuNVVnNlNEUWEyek10N1k2SGhXXzZFX3JFQXZGNHR6dVkzLVVEdmprMFhIcDdtQnhaMmZtNUxYamVIS2h2VkYxZHE3NFl5eVFkN0kyeDF5Yy1MNkZvbXpRYTFDMFZhX0NHcmEyVzlZdUMxX1VDYVowNmVVTnExRnBhVmZqeWRGWGtYNldBV01NOVRFdDNqQTc0RnlySXU0aEs1SGZCc3l6M1RNS0hQOC1SV3RIcFQ4?oc=5",
           "source": "MoneyDJ / Google News",
           "date": "Mon, 25 May 2026 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "國際財經新聞-內文 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMWlEZ1diQkctd2J0dmtxNmZzd0NzS1doSEV6X0lMV08zaXRfcDRpVFRYbXV4dkIxYmd2U0pDRy1tYVFlUXZTbXpsNTBJTlI4UDVkNG13Y3JCb0Qtd0JSMjRMcWZtano3VThBdHBiZDB0UXdEM0NDUjdCNFdYZ2dVOGxaVFlHZG9rYmpsWWhlcEVNdmVkUnk1VmY3VmFmUXpMQUdjNHkxSG1hRWhnOThpRFdJNVhXcm5CWmViX2hCMno0azNKc2N3?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Thu, 25 Jun 2026 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "國際財經新聞-內文 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMEhRc1JWNW9DMmdGdllVdEZWUTBwWWtNYUhQZ05VWUptR2s3ZFFPYmp1cHZ5MEFVWGVoVTJQeEwyZUdORmNNSlhvaktlS3hNcGRQbDFhR3BDMzdaZXNXM0hEVDdyNmk5eHdzVHd2ZDhGa2c0OW9TRFYtdmZBek9iZnFMQ2JfN3c3SDNlR0l3S2VyZ3NkWGJTbzhTb0dLM3g0OWVCMGtFZEozQnV2eFhvZnhYeENWX3hsc2dUVE9oUFhlb2huaWNF?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Thu, 25 Jun 2026 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "國際財經新聞-內文 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemtvMGtIeUl5WkxxaFd4SUpIVnRSM1hhMTlvVFZwUDhYYVRsWG5oOUNwdzhSeDdIRlBjXzBLamx3WlZoTHNqTGFONXVIQ1RoUVVyZUFJdXhYUmdZUU5vNjFGbllPUV8xNlMwYnNOR1dnUUh1eWxKZDQ5LVdtYnR2bkZOczlRM01udDhTTGxTRlFjeXZLUENpN2lzemEyV1ZYeEtJNkhXaDdxNUdBek55V25FY1dpaDFvLVZ4Qy00RlYyeXNoMDJJ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Thu, 25 Jun 2026 07:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "國際財經新聞-內文 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2xuT1Q5ZnBYdVY4QW5BTjcybUFJeWQ5ZkoxNzJIRDZXNkNzdmY0eUVGRFNsSENJeXl0cFNvTXg1SDc2SjdhT1lXYjJzNXoteUNiS0xmT2VZNG1RWDJKLXpZWEZldFN4aTFwUGZNejRvQktFTmQ1cEs3Ul9wSjdES2V2SkhTMHZTdkh1ZlFGNEZPeHZvYWlXcHd4dEFTYjdrOHJJS1BsLUFObTNXampzYjZMZEJ1TXlNbWRCelVCS2JUTkhhLVkw?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Thu, 25 Jun 2026 07:00:00 GMT",
           "sentiment": "中性"
         }
       ],
@@ -32424,7 +32379,7 @@
         "support": 35.5,
         "resistance": 92.0,
         "upside_pct": null,
-        "downside_pct": 15.375446960667466,
+        "downside_pct": 11.4713216957606,
         "rr": null,
         "entry_low": 35.145,
         "entry_high": 36.565,
@@ -32451,8 +32406,8 @@
       "name": "宇川精材",
       "market": "Emerging",
       "weight": false,
-      "close": 84.8,
-      "change_pct": 1.8007202881152429,
+      "close": 81.5,
+      "change_pct": -3.891509433962259,
       "eps_ttm": -4.0,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": -4.0,
@@ -32567,9 +32522,9 @@
       "buzz_score": 0,
       "institution": {
         "foreign": {
-          "d1": 0.354,
-          "d5": 20.164,
-          "d20": -128.119
+          "d1": -10.064,
+          "d5": 7.160000000000001,
+          "d20": -85.92399999999999
         },
         "trust": {
           "d1": 0.0,
@@ -32581,11 +32536,11 @@
           "d5": 0.0,
           "d20": 0.0
         },
-        "total5": 20.164,
+        "total5": 7.160000000000001,
         "signal": "法人偏多",
-        "streak": "連買2日",
-        "foreign_streak": "連買2日",
-        "last_date": "2026-12-22"
+        "streak": "連賣1日",
+        "foreign_streak": "連賣1日",
+        "last_date": "2026-12-23"
       },
       "history": [
         {
@@ -34183,6 +34138,13 @@
           "ma20": 85.575,
           "ma60": 117.06833333333334,
           "ma120": 137.01749999999998
+        },
+        {
+          "date": "2026-12-23",
+          "close": 81.5,
+          "ma20": 85.30499999999999,
+          "ma60": 115.57666666666667,
+          "ma120": 136.20083333333335
         }
       ],
       "news": [
@@ -34240,9 +34202,9 @@
       "score": {
         "fundamental": 14,
         "chip": 21,
-        "technical": 3,
+        "technical": 0,
         "valuation": 12,
-        "total": 50
+        "total": 47
       },
       "score_history": [
         {
@@ -34625,18 +34587,18 @@
           "date": "2026-12-23",
           "fundamental": 14,
           "chip": 21,
-          "technical": 3,
+          "technical": 0,
           "valuation": 12,
-          "total": 50
+          "total": 47
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": 18,
+      "score_change_1d": -3,
+      "score_change_5d": 15,
       "risk_reward": {
         "support": 69.7,
         "resistance": 170.5,
         "upside_pct": null,
-        "downside_pct": 17.8066037735849,
+        "downside_pct": 14.47852760736196,
         "rr": null,
         "entry_low": 69.003,
         "entry_high": 71.79100000000001,
@@ -34662,12 +34624,12 @@
       "name": "家登",
       "market": "TPEx",
       "weight": false,
-      "close": 378.5,
-      "change_pct": 0.26490066225166586,
+      "close": 362.0,
+      "change_pct": -4.35931307793923,
       "eps_ttm": 17.77,
       "eps_source": "近四季官方單季 EPS 加總",
       "forward_eps": 24.13308046804484,
-      "pe": 21.32,
+      "pe": 20.39,
       "quarterly_eps": [
         {
           "quarter": "2024Q4",
@@ -34787,20 +34749,20 @@
           "revenue": 996062000.0
         }
       ],
-      "target_low": 821.248728327566,
+      "target_low": 819.8610762006533,
       "target_base": 977.1484281511357,
       "target_high": 1252.929205199718,
       "valuation_note": "Forward EPS × 歷史 PE 25% / 50% / 75% 分位；模型與現價差距過大，請降低權重",
       "valuation_status": "低於保守價",
-      "trend": "中性",
+      "trend": "空頭",
       "quarter_high": 594.0,
       "quarter_low": 283.5,
       "buzz_score": 0,
       "institution": {
         "foreign": {
-          "d1": -26.952,
-          "d5": 151.299,
-          "d20": -702.956
+          "d1": -206.634,
+          "d5": -103.46499999999999,
+          "d20": -672.403
         },
         "trust": {
           "d1": 0.0,
@@ -34808,24 +34770,17 @@
           "d20": 65.566
         },
         "dealer": {
-          "d1": -5.255,
-          "d5": -18.578999999999997,
-          "d20": -61.203
+          "d1": -5.701,
+          "d5": -15.407999999999998,
+          "d20": -69.717
         },
-        "total5": 132.72000000000003,
-        "signal": "法人偏多",
-        "streak": "連賣2日",
-        "foreign_streak": "連賣2日",
-        "last_date": "2026-12-22"
+        "total5": -118.87299999999996,
+        "signal": "法人偏空",
+        "streak": "連賣3日",
+        "foreign_streak": "連賣3日",
+        "last_date": "2026-12-23"
       },
       "history": [
-        {
-          "date": "2025-11-26",
-          "close": 343.0,
-          "ma20": 337.9,
-          "ma60": 332.7583333333333,
-          "ma120": 330.5
-        },
         {
           "date": "2025-11-27",
           "close": 337.0,
@@ -36638,14 +36593,21 @@
           "ma20": 370.0,
           "ma60": 439.525,
           "ma120": 463.22083333333336
+        },
+        {
+          "date": "2026-12-23",
+          "close": 362.0,
+          "ma20": 371.325,
+          "ma60": 436.7583333333333,
+          "ma120": 462.00416666666666
         }
       ],
       "news": [
         {
-          "title": "家登 115年11月營收9.96億、年增35.81% - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKVU5JcW9qbk5BQUcxbUNmNUVXQmhvQzZTQ2E3bnpMbUxaUF9pOXJzQUVibW1xaGQtZS1zUGxUdTMtZndyMDIzUDZyb3ZTWG9kXzhBVXpDdV9Fb3BILS13ajBkeW15SGJ2eFJsYzNTbzQyX29QY2FWX0hnVVAyUQ?oc=5",
+          "title": "家登 102年11月營收1.61億、年減22.26% - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DdjczTlhERVFzRXUzTE1wNGhkZUlIV0lqX2dldnFNZ2F1SEQxNXVFV1ZxZlUySXVCdkd4QXp0ckxtVFJyNEFXRFFyUlJTMWRvaG1STDJHN2JqNDZKeVdXcmJMMFBmUnlIWlp6OHcyNHk0OWNBR2JkcEdmVVNMdw?oc=5",
           "source": "MoneyDJ / Google News",
-          "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "date": "Tue, 10 Dec 2013 08:00:00 GMT",
           "sentiment": "中性"
         },
         {
@@ -36663,6 +36625,13 @@
           "sentiment": "中性"
         },
         {
+          "title": "家登買回庫藏股858張、均價365.94元 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbVdJX0p3cU0zcmFXUW93RDBWaUZ4ME9SNjFVWUNMSUtsbXNGWEkwRkt1TlZlOTVmWVFXQV9MS2JWbDRLa3U0ZThLNjJraTdrRUtPUWp2aXZFbzNaZjhEZjQ3Ri1SS1JQenExZms0a2lyaEgtWEY0QlJFdXFwYnA0cURSRmkzZk9TNWxUcTNtWXRYdw?oc=5",
+          "source": "MoneyDJ / Google News",
+          "date": "Wed, 23 Dec 2026 07:11:00 GMT",
+          "sentiment": "中性"
+        },
+        {
           "title": "家登11月營收創高，Q4營運拚優Q3 - 頭條新聞 - 新聞 - MoneyDJ",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XcHh3WWNueGoySXF2MGRuUDdHcmVYTHA0NGQxSV9Hc1Fjb2N5YzA5QXlkY0l4V01heWlLYVo3eWxqN3NjRGt2M2FEajNoQjNna2tMcXNtSUVTYU9na0ZvSzcyaERzTS0xVDMtSWQ0RUpFRDZfWHV6U2FqYTB2QQ?oc=5",
           "source": "MoneyDJ / Google News",
@@ -36670,17 +36639,10 @@
           "sentiment": "利多"
         },
         {
-          "title": "家登 本公司訂定114年上半年度之現金股利除息交易日 - 台股 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZVVEzdVJkMmNJbjN1aV95Q2EwVVVQbnQycURkU0Q2SE5CT05FRlFWVWtMSTRIZ3lCRE5OQUVOa20zeDNGeXBWRjZzNWg4VjFLc09nWFppdVJIOXVjVFZnc01leGktNzBUemFKSS1JUExWaTZnSXJMTTZzaw?oc=5",
+          "title": "家登申報生效之國內第二次有擔保轉換公司債及延長募集期間案獲准廢止 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wY0dyREhZRzExWGp6WEFhRk9HV29rTTYxSGxLdVVPMlMwZXNWMzZmRzJabmJjQkgwTWx6eW4wUnhURnRJRm1nRzZWT1J2TFhvbkg2djdwalhHQ0lYdWloSHdzWW1LbGRkRTMxMlFqUlY0cldHR1NQMUIxUkx3QQ?oc=5",
           "source": "MoneyDJ / Google News",
-          "date": "Thu, 06 Nov 2025 08:00:00 GMT",
-          "sentiment": "中性"
-        },
-        {
-          "title": "家登10月營收年增近一倍，創歷史新高 - 頭條新聞 - 新聞 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLSElLSjN0Qzh4ajlFR2JrdG1OTUNidmVRS0RFWW85RU1zTEEzLVdnUEJlR003c21RMG5OZWNMQUVIby1XbVZYNjEtbGdYNkN0VmNjV00xeTRCMW1rU0dHZENFWVNqV3hBMmg5NjlxWW1WZGxoYkxmbzZPcVA1QQ?oc=5",
-          "source": "MoneyDJ / Google News",
-          "date": "Wed, 10 Nov 2021 08:00:00 GMT",
+          "date": "Thu, 09 Feb 2017 08:00:00 GMT",
           "sentiment": "中性"
         }
       ],
@@ -36694,10 +36656,10 @@
       },
       "score": {
         "fundamental": 25,
-        "chip": 21,
-        "technical": 14,
+        "chip": 3,
+        "technical": 0,
         "valuation": 25,
-        "total": 85
+        "total": 53
       },
       "score_history": [
         {
@@ -37079,19 +37041,19 @@
         {
           "date": "2026-12-23",
           "fundamental": 25,
-          "chip": 21,
-          "technical": 14,
+          "chip": 3,
+          "technical": 0,
           "valuation": 25,
-          "total": 85
+          "total": 53
         }
       ],
-      "score_change_1d": 0,
-      "score_change_5d": 18,
+      "score_change_1d": -32,
+      "score_change_5d": -14,
       "risk_reward": {
         "support": 283.5,
         "resistance": 594.0,
         "upside_pct": null,
-        "downside_pct": 25.09907529722589,
+        "downside_pct": 21.685082872928177,
         "rr": null,
         "entry_low": 280.665,
         "entry_high": 292.005,
@@ -37104,12 +37066,12 @@
         ]
       },
       "decision": {
-        "zone": "強勢續追",
+        "zone": "風險警戒",
         "reasons": [
-          "綜合 85 分",
-          "法人近5日買超"
+          "法人近5日賣超",
+          "技術偏弱"
         ],
-        "upside": 158.1633892076977
+        "upside": 169.9305050141259
       }
     }
   ]
